@@ -1,39 +1,39 @@
 # The Daily Digest
 
-_Saturday, November 28, 2026 — generated 1:06 PM EST_
+_Sunday, November 29, 2026 — generated 1:37 PM EST_
 
 ## NYT
-### [Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps](https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html)
-Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.
-<sub>Nov 28, 5:02 AM</sub>
+### [Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout](https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html)
+A fight is escalating over the direction of the political movement that President Trump started.
+<sub>Nov 29, 12:09 PM</sub>
 
 ## NPR
-### [EPA says initial tests show no toxic lead contamination in Iowa following detonation](https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing)
-U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency.
-<sub>Nov 28, 12:32 PM</sub>
+### [College Board says hackers likely used AI to access student accounts](https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts)
+The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.
+<sub>Nov 29, 11:32 AM</sub>
 
 ## WaPo Politics
 _Couldn't load this source: Remote end closed connection without response_
 
 ## BBC News
-### [Argentina's bid to stop Falklands oil drilling rejected](https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss)
-A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.
-<sub>Nov 28, 1:01 PM</sub>
+### [Man charged with 16-year-old girl's murder](https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss)
+Milon Matubber is due before magistrates over the death of the teenager at a house in east London.
+<sub>Nov 29, 11:20 AM</sub>
 
 ## The Guardian
-### [The picture-perfect California beach where visitors keep dying](https://www.theguardian.com/us-news/2026/nov/28/california-panther-beach-danger)
-The deaths of four people and the disappearance of another in six months have raised questions about Panther beach and what can be done to keep people safer Panther state beach in California looks like something out of a…
-<sub>Nov 28, 7:00 AM</sub>
+### [Bargain hunting at 4.30am and hiding post from my family: am I addicted to Vinted?](https://www.theguardian.com/money/2026/nov/29/vinted-shopping-am-i-addicted)
+The experts who treat gambling and substance misuse are increasingly seeing online shopping addicts, too. But fixing the problem isn’t as simple as just deleting the apps One Monday morning, eight days before I got marri…
+<sub>Nov 29, 1:00 AM</sub>
 
 ## Al Jazeera
-### [Dozens reported killed in series of Myanmar air attacks](https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss)
-A wedding party, school, monastery, market and camp for displaced people were bombed.
-<sub>Nov 28, 12:29 PM</sub>
+### [F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes](https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss)
+World champ finishes ahead of Mercedes teammate George Russell, who led for most of the race but was unlucky in the end.
+<sub>Nov 29, 1:08 PM</sub>
 
 ## Ars Technica
-### [2026 Kindle Paperwhite review: Page-turn buttons are back, for a price](https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/)
-Kindles are getting costlier faster than they're getting better.
-<sub>Nov 28, 7:00 AM</sub>
+### [Review: VisionQuest is a satisfying end to WandaVision trilogy](https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/)
+Clever production design, wry humor, and stellar performances make this a worthy MCU addition.
+<sub>Nov 29, 1:23 PM</sub>
 
 ## WIRED Backchannel
 ### [A Journey Through the Absurd Hell of Trump’s Third-Country Deportations](https://www.wired.com/story/journey-through-the-pathetic-absurd-hell-of-trumps-third-country-deportations/)
@@ -41,9 +41,9 @@ How a Thai-born, US-raised Cambodian refugee ended up a prisoner of Africa’s l
 <sub>Nov 25, 6:00 AM</sub>
 
 ## WIRED Science
-### [Swift Saw the Secrets of Space Before Falling to Earth](https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/)
-Designed for a two-year mission, the Neil Gehrels Swift Observatory saw thousands of gamma-ray bursts and stars being torn apart by black holes over 22 years before burning up in Earth’s atmosphere.
-<sub>Nov 28, 6:30 AM</sub>
+### [Mathematicians Spent Decades Making a Sandwich—Well Sort Of](https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/)
+Solving the graph sandwich conjecture provides a way to map out complex networks that would otherwise be nearly impossible to analyze together.
+<sub>Nov 29, 6:30 AM</sub>
 
 ## WIRED Business
 ### [A New Breed of Chip Runs AI Models Using Waves of Light](https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/)
@@ -56,9 +56,9 @@ Ten years after the Brexit vote, Andy Burnham, the Prime Minister, is considerin
 <sub>Nov 28, 6:00 AM</sub>
 
 ## New York Mag The Cut
-### [93 Best Black Friday Fashion Deals That Are Still Available](http://www.thecut.com/article/best-black-friday-fashion-sales-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-From Aritzia, Madewell, Nordstrom, Reformation, and more.
-<sub>Nov 28, 8:30 AM</sub>
+### [My Favorite K-Beauty Products Are Still on Sale for Black Friday](http://www.thecut.com/article/black-friday-cyber-monday-k-beauty-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+Deals on Skin1004, Medicube, Cosrx, and more.
+<sub>Nov 29, 11:45 AM</sub>
 
 ## New York Mag Curbed
 ### [‘It Was Jane Austen All the Way’](http://www.curbed.com/article/brian-sawyer-greenwich-village-penthouse-english-cottage.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
@@ -66,9 +66,9 @@ The designer Brian Sawyer used every trick to turn a one-bedroom penthouse in Gr
 <sub>Nov 28, 7:00 AM</sub>
 
 ## Fox59
-### [Pedestrian killed in crash on north side of Indianapolis](https://fox59.com/news/pedestrian-critically-injured-in-crash-on-north-side-of-indianapolis/)
-INDIANAPOLIS — A pedestrian was killed in a crash on the north side of Indianapolis on Friday night. According to the Indianapolis Metropolitan Police Department, officers were called to the 4600 block of North Keystone…
-<sub>Nov 27, 7:57 PM</sub>
+### [Woman in critical condition following explosion in Madison County residence](https://fox59.com/news/woman-in-critical-condition-following-explosion-in-madison-county-residence/)
+FORTVILLE, Ind. — A woman is in critical condition following an explosion in a Madison County residence on Saturday evening. According to the Madison County Sheriff's Office, deputies and fire agencies were called to a r…
+<sub>Nov 29, 11:42 AM</sub>
 
 ## Mirror Indy
 ### [Want to cook more nutritious meals? Learn how Dec. 1 and 15](https://mirrorindy.org/free-nutrition-class-marion-county-public-health-department-gleaners-food-bank-decatur-township/)
