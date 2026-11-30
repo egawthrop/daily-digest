@@ -1,39 +1,39 @@
 # The Daily Digest
 
-_Sunday, November 29, 2026 — generated 1:37 PM EST_
+_Monday, November 30, 2026 — generated 6:13 PM EST_
 
 ## NYT
-### [Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout](https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html)
-A fight is escalating over the direction of the political movement that President Trump started.
-<sub>Nov 29, 12:09 PM</sub>
+### [Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels](https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html)
+The S&P 500 had its worst monthly performance since March, despite a rally in the last week.
+<sub>Nov 30, 4:05 PM</sub>
 
 ## NPR
-### [College Board says hackers likely used AI to access student accounts](https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts)
-The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.
-<sub>Nov 29, 11:32 AM</sub>
+### [School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan](https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan)
+The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.
+<sub>Nov 30, 5:12 PM</sub>
 
 ## WaPo Politics
 _Couldn't load this source: Remote end closed connection without response_
 
 ## BBC News
-### [Man charged with 16-year-old girl's murder](https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss)
-Milon Matubber is due before magistrates over the death of the teenager at a house in east London.
-<sub>Nov 29, 11:20 AM</sub>
+### [Burnham warns AI reaching a 'tipping point' as he calls for new safeguards](https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss)
+The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP.
+<sub>Nov 30, 3:50 PM</sub>
 
 ## The Guardian
-### [Bargain hunting at 4.30am and hiding post from my family: am I addicted to Vinted?](https://www.theguardian.com/money/2026/nov/29/vinted-shopping-am-i-addicted)
-The experts who treat gambling and substance misuse are increasingly seeing online shopping addicts, too. But fixing the problem isn’t as simple as just deleting the apps One Monday morning, eight days before I got marri…
-<sub>Nov 29, 1:00 AM</sub>
+### [In Spain, we’ve just called an end to eight years of progress. And it feels like a sad step back in time | María Ramírez](https://www.theguardian.com/commentisfree/2026/nov/30/spain-elections-ending-eight-years-of-progress-pedro-sanchez)
+Defeat for Pedro Sánchez’s government means the unravelling of policies that made Spain a better place to live and an outlier in Europe As a Spaniard born a few months after the first free election in the post-Franco era…
+<sub>Nov 30, 9:02 AM</sub>
 
 ## Al Jazeera
-### [F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes](https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss)
-World champ finishes ahead of Mercedes teammate George Russell, who led for most of the race but was unlucky in the end.
-<sub>Nov 29, 1:08 PM</sub>
+### [Did Palestine just lose its staunchest supporter in Europe?](https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss)
+Spain’s Pedro Sanchez has been defeated in Sunday’s election and the People’s Party and far-right Vox won a majority.
+<sub>Nov 30, 5:22 PM</sub>
 
 ## Ars Technica
-### [Review: VisionQuest is a satisfying end to WandaVision trilogy](https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/)
-Clever production design, wry humor, and stellar performances make this a worthy MCU addition.
-<sub>Nov 29, 1:23 PM</sub>
+### [February's Steam Next Fest is canceled as Valve is swamped by AI slop](https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/)
+Platform review process can't keep up with "the recent substantial increase in games."
+<sub>Nov 30, 5:19 PM</sub>
 
 ## WIRED Backchannel
 ### [A Journey Through the Absurd Hell of Trump’s Third-Country Deportations](https://www.wired.com/story/journey-through-the-pathetic-absurd-hell-of-trumps-third-country-deportations/)
@@ -46,31 +46,31 @@ Solving the graph sandwich conjecture provides a way to map out complex networks
 <sub>Nov 29, 6:30 AM</sub>
 
 ## WIRED Business
-### [A New Breed of Chip Runs AI Models Using Waves of Light](https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/)
-German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.
-<sub>Nov 27, 2:00 AM</sub>
+### [Trump Media Is in a World of Trouble](https://www.wired.com/story/trump-media-is-in-a-world-of-trouble/)
+The company behind Truth Social faces a plummeting stock price, multiple investigations, and just took out $450 million in loans on Monday. And that’s just for starters.
+<sub>Nov 30, 6:00 AM</sub>
 
 ## The New Yorker
-### [Could Britain Rejoin the E.U.?](https://www.newyorker.com/news/letter-from-the-uk/could-britain-rejoin-the-eu)
-Ten years after the Brexit vote, Andy Burnham, the Prime Minister, is considering undoing the country’s enduring mistake.
-<sub>Nov 28, 6:00 AM</sub>
+### [A Medical Journal Retracts a Paper That Changed Breast-Feeding Guidance](https://www.newyorker.com/news/the-lede/a-medical-journal-retracts-a-paper-that-changed-breast-feeding-guidance)
+The Lancet reported that a baby died from opioids in breast milk. But the paper omitted key data.
+<sub>Nov 30, 6:00 AM</sub>
 
 ## New York Mag The Cut
-### [My Favorite K-Beauty Products Are Still on Sale for Black Friday](http://www.thecut.com/article/black-friday-cyber-monday-k-beauty-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-Deals on Skin1004, Medicube, Cosrx, and more.
-<sub>Nov 29, 11:45 AM</sub>
+### [Final Hours: Shop These Cyber Monday Bedding and Home Deals Before They End](http://www.thecut.com/article/black-friday-cyber-monday-bedding-home-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+Save on items from Wayfair, Crate & Barrel, Brooklinen, and more.
+<sub>Nov 30, 4:52 PM</sub>
 
 ## New York Mag Curbed
-### [‘It Was Jane Austen All the Way’](http://www.curbed.com/article/brian-sawyer-greenwich-village-penthouse-english-cottage.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-The designer Brian Sawyer used every trick to turn a one-bedroom penthouse in Greenwich Village into an English cottage.
-<sub>Nov 28, 7:00 AM</sub>
+### [A Greenwich Village Studio With a View Downtown for $749,000](http://www.curbed.com/article/under-a-million-apartments-greenwich-village-clinton-hill-murray-hill-uws.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+And a two-bedroom corner unit in Clinton Hill.
+<sub>Nov 30, 4:12 PM</sub>
 
 ## Fox59
-### [Woman in critical condition following explosion in Madison County residence](https://fox59.com/news/woman-in-critical-condition-following-explosion-in-madison-county-residence/)
-FORTVILLE, Ind. — A woman is in critical condition following an explosion in a Madison County residence on Saturday evening. According to the Madison County Sheriff's Office, deputies and fire agencies were called to a r…
-<sub>Nov 29, 11:42 AM</sub>
+### [Docs: Man stalked ex-partner, planned to blow up her vehicle in Greenwood](https://fox59.com/indiana-news/docs-man-stalked-ex-partner-planned-to-blow-up-her-vehicle-in-greenwood/)
+GREENWOOD, Ind. -- Police have arrested a man previously convicted of stalking for allegedly planning to blow up his ex-partner's vehicle in Greenwood. According to court documents, 31-year-old Hunter Harrington faces th…
+<sub>Nov 30, 1:29 PM</sub>
 
 ## Mirror Indy
-### [Want to cook more nutritious meals? Learn how Dec. 1 and 15](https://mirrorindy.org/free-nutrition-class-marion-county-public-health-department-gleaners-food-bank-decatur-township/)
-Cook affordable meals with items from Gleaners Food Bank in Decatur Township. The post Want to cook more nutritious meals? Learn how Dec. 1 and 15 appeared first on Mirror Indy .
-<sub>Nov 25, 2:11 PM</sub>
+### [How to protect yourself: Eskenazi Health data breach affects more than 17,000 patients](https://mirrorindy.org/how-to-protect-yourself-eskenazi-health-data-breach-affects-more-than-17000-patients/)
+Eskenazi Health has reported multiple breaches in 2026. The post How to protect yourself: Eskenazi Health data breach affects more than 17,000 patients appeared first on Mirror Indy .
+<sub>Nov 30, 1:47 PM</sub>
