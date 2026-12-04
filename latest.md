@@ -1,76 +1,76 @@
 # The Daily Digest
 
-_Monday, November 30, 2026 — generated 6:13 PM EST_
+_Friday, December 4, 2026 — generated 1:49 PM EST_
 
 ## NYT
-### [Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels](https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html)
-The S&P 500 had its worst monthly performance since March, despite a rally in the last week.
-<sub>Nov 30, 4:05 PM</sub>
+### [Scams, Lawsuits and Data Centers: The Man Married to Alice Huang](https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html)
+Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.
+<sub>Dec 4, 12:15 PM</sub>
 
 ## NPR
-### [School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan](https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan)
-The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.
-<sub>Nov 30, 5:12 PM</sub>
+### [Planes drop leaflets over Havana calling for free Cuban elections](https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba)
+Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.
+<sub>Dec 4, 12:45 PM</sub>
 
 ## WaPo Politics
 _Couldn't load this source: Remote end closed connection without response_
 
 ## BBC News
-### [Burnham warns AI reaching a 'tipping point' as he calls for new safeguards](https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss)
-The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP.
-<sub>Nov 30, 3:50 PM</sub>
+### [Man jailed for murdering woman, 24, in attack copying Dexter TV show](https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss)
+Benjamin Day is handed a life sentence for the "horrific, premeditated" murder of Maria Saceanu.
+<sub>Dec 4, 10:32 AM</sub>
 
 ## The Guardian
-### [In Spain, we’ve just called an end to eight years of progress. And it feels like a sad step back in time | María Ramírez](https://www.theguardian.com/commentisfree/2026/nov/30/spain-elections-ending-eight-years-of-progress-pedro-sanchez)
-Defeat for Pedro Sánchez’s government means the unravelling of policies that made Spain a better place to live and an outlier in Europe As a Spaniard born a few months after the first free election in the post-Franco era…
-<sub>Nov 30, 9:02 AM</sub>
+### [Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland](https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai)
+Clear rules protect society from nuclear risks, bad medicine and dangerous airlines. That AI receives less oversight is a perilous absurdity As marketing strategies go, it’s certainly bold. This week, yet another tech bo…
+<sub>Dec 4, 11:45 AM</sub>
 
 ## Al Jazeera
-### [Did Palestine just lose its staunchest supporter in Europe?](https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss)
-Spain’s Pedro Sanchez has been defeated in Sunday’s election and the People’s Party and far-right Vox won a majority.
-<sub>Nov 30, 5:22 PM</sub>
+### [Trump ex-national security adviser Bolton sentenced to six months in prison](https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss)
+Top Trump critic, who served in president's first term, pleaded guilty to mishandling classified info in June.
+<sub>Dec 4, 1:31 PM</sub>
 
 ## Ars Technica
-### [February's Steam Next Fest is canceled as Valve is swamped by AI slop](https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/)
-Platform review process can't keep up with "the recent substantial increase in games."
-<sub>Nov 30, 5:19 PM</sub>
+### [The European Space Agency is seeking its own human spaceflight program](https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/)
+"There's a huge uncertainty for Europe if we want to continue exploring space with humans."
+<sub>Dec 4, 1:27 PM</sub>
 
 ## WIRED Backchannel
-### [A Journey Through the Absurd Hell of Trump’s Third-Country Deportations](https://www.wired.com/story/journey-through-the-pathetic-absurd-hell-of-trumps-third-country-deportations/)
-How a Thai-born, US-raised Cambodian refugee ended up a prisoner of Africa’s last absolute monarch.
-<sub>Nov 25, 6:00 AM</sub>
+### [AI Has So Many Problems. Local AI Might Solve Them All](https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/)
+Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.
+<sub>Dec 2, 6:00 AM</sub>
 
 ## WIRED Science
-### [Mathematicians Spent Decades Making a Sandwich—Well Sort Of](https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/)
-Solving the graph sandwich conjecture provides a way to map out complex networks that would otherwise be nearly impossible to analyze together.
-<sub>Nov 29, 6:30 AM</sub>
+### [AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI](https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/)
+Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.
+<sub>Dec 4, 5:30 AM</sub>
 
 ## WIRED Business
-### [Trump Media Is in a World of Trouble](https://www.wired.com/story/trump-media-is-in-a-world-of-trouble/)
-The company behind Truth Social faces a plummeting stock price, multiple investigations, and just took out $450 million in loans on Monday. And that’s just for starters.
-<sub>Nov 30, 6:00 AM</sub>
+### [Jensen Huang’s Testimony Was an Embarrassment](https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/)
+The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go.
+<sub>Dec 4, 11:00 AM</sub>
 
 ## The New Yorker
-### [A Medical Journal Retracts a Paper That Changed Breast-Feeding Guidance](https://www.newyorker.com/news/the-lede/a-medical-journal-retracts-a-paper-that-changed-breast-feeding-guidance)
-The Lancet reported that a baby died from opioids in breast milk. But the paper omitted key data.
-<sub>Nov 30, 6:00 AM</sub>
+### [Jensen Huang’s Week on Capitol Hill](https://www.newyorker.com/news/the-lede/jensen-huangs-week-on-capitol-hill)
+As the embattled Nvidia C.E.O. got interrogated by Congress, President Trump insisted that Huang was like “Babe Ruth, whether you like it or not.”
+<sub>Dec 3, 6:02 PM</sub>
 
 ## New York Mag The Cut
-### [Final Hours: Shop These Cyber Monday Bedding and Home Deals Before They End](http://www.thecut.com/article/black-friday-cyber-monday-bedding-home-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-Save on items from Wayfair, Crate & Barrel, Brooklinen, and more.
-<sub>Nov 30, 4:52 PM</sub>
+### [Dakota Johnson and MGK Are Taylor Swift–Approved](http://www.thecut.com/article/dakota-johnson-and-mgk-are-taylor-swiftapproved.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+You know things are getting serious when she invites you to the Chiefs box.
+<sub>Dec 4, 12:04 PM</sub>
 
 ## New York Mag Curbed
-### [A Greenwich Village Studio With a View Downtown for $749,000](http://www.curbed.com/article/under-a-million-apartments-greenwich-village-clinton-hill-murray-hill-uws.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-And a two-bedroom corner unit in Clinton Hill.
-<sub>Nov 30, 4:12 PM</sub>
+### [Good Chintz, a Better Balcony, and Great Casements](http://www.curbed.com/article/best-nyc-apartments-for-rent-december-4-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+This week’s worth-it New York City apartment listings.
+<sub>Dec 4, 7:00 AM</sub>
 
 ## Fox59
-### [Docs: Man stalked ex-partner, planned to blow up her vehicle in Greenwood](https://fox59.com/indiana-news/docs-man-stalked-ex-partner-planned-to-blow-up-her-vehicle-in-greenwood/)
-GREENWOOD, Ind. -- Police have arrested a man previously convicted of stalking for allegedly planning to blow up his ex-partner's vehicle in Greenwood. According to court documents, 31-year-old Hunter Harrington faces th…
-<sub>Nov 30, 1:29 PM</sub>
+### [Docs: Columbus man molested 7-year-old](https://fox59.com/news/docs-columbus-man-molested-7-year-old/)
+COLUMBUS, Ind. -- Police have arrested a Columbus man accused of molesting a child. According to court documents, Benjamin Hubbard faces two counts of child molesting, with one being a Level 1 Felony and the other being…
+<sub>Dec 4, 10:27 AM</sub>
 
 ## Mirror Indy
-### [How to protect yourself: Eskenazi Health data breach affects more than 17,000 patients](https://mirrorindy.org/how-to-protect-yourself-eskenazi-health-data-breach-affects-more-than-17000-patients/)
-Eskenazi Health has reported multiple breaches in 2026. The post How to protect yourself: Eskenazi Health data breach affects more than 17,000 patients appeared first on Mirror Indy .
-<sub>Nov 30, 1:47 PM</sub>
+### [East side faith, community leaders demand city halt data center tax breaks](https://mirrorindy.org/east-side-faith-community-leaders-demand-city-halt-data-center-tax-breaks/)
+DC Blox announced Wednesday that it pulled its request for a tax abatement for the data center project on the east side. Community and faith leaders said this is a win, but the fight is far from over. The post East side…
+<sub>Dec 4, 1:03 PM</sub>
