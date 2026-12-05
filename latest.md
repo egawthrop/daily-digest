@@ -1,39 +1,39 @@
 # The Daily Digest
 
-_Friday, December 4, 2026 — generated 1:49 PM EST_
+_Saturday, December 5, 2026 — generated 1:45 PM EST_
 
 ## NYT
-### [Scams, Lawsuits and Data Centers: The Man Married to Alice Huang](https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html)
-Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.
-<sub>Dec 4, 12:15 PM</sub>
+### [U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous](https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html)
+Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.
+<sub>Dec 5, 12:01 AM</sub>
 
 ## NPR
-### [Planes drop leaflets over Havana calling for free Cuban elections](https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba)
-Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.
-<sub>Dec 4, 12:45 PM</sub>
+### [Trump pardons jazz singer Billie Holiday, dozens of others](https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday)
+The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.
+<sub>Dec 5, 1:25 PM</sub>
 
 ## WaPo Politics
 _Couldn't load this source: Remote end closed connection without response_
 
 ## BBC News
-### [Man jailed for murdering woman, 24, in attack copying Dexter TV show](https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss)
-Benjamin Day is handed a life sentence for the "horrific, premeditated" murder of Maria Saceanu.
-<sub>Dec 4, 10:32 AM</sub>
+### [MI6 chief accuses Russia of sabotage, assassinations and cyber attacks](https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss)
+In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a "world of unpeace" that is "complex, contested" and "on an escalatory path".
+<sub>Dec 5, 7:57 AM</sub>
 
 ## The Guardian
-### [Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland](https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai)
-Clear rules protect society from nuclear risks, bad medicine and dangerous airlines. That AI receives less oversight is a perilous absurdity As marketing strategies go, it’s certainly bold. This week, yet another tech bo…
-<sub>Dec 4, 11:45 AM</sub>
+### [Eighty-one years since she was pulled from the rubble of Hiroshima, one woman still fights for her dream of a nuclear-free world](https://www.theguardian.com/world/2026/dec/05/hiroshima-atomic-bomb-survivor-setsuko-thurlow-still-dreams-of-a-nuclear-free-world)
+Despite the symbolism of Trump, Putin and Xi lauding the goal of nuclear disarmament, it seems a distant hope. One survivor remains optimistic Setsuko Thurlow remembers her sister most vividly, crying out in pain, carryi…
+<sub>Dec 5, 5:00 AM</sub>
 
 ## Al Jazeera
-### [Trump ex-national security adviser Bolton sentenced to six months in prison](https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss)
-Top Trump critic, who served in president's first term, pleaded guilty to mishandling classified info in June.
-<sub>Dec 4, 1:31 PM</sub>
+### [Hezbollah chief vows political campaign to defend group’s ‘existence’](https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss)
+Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.
+<sub>Dec 5, 12:15 PM</sub>
 
 ## Ars Technica
-### [The European Space Agency is seeking its own human spaceflight program](https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/)
-"There's a huge uncertainty for Europe if we want to continue exploring space with humans."
-<sub>Dec 4, 1:27 PM</sub>
+### [How TikTok turns teenage insecurity into an algorithmic rabbit hole](https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/)
+Researchers say one in four recommended videos violated TikTok's own safety policies.
+<sub>Dec 5, 7:00 AM</sub>
 
 ## WIRED Backchannel
 ### [AI Has So Many Problems. Local AI Might Solve Them All](https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/)
@@ -41,9 +41,9 @@ Sick of worrying about hacks and privacy breaches and everything else bedeviling
 <sub>Dec 2, 6:00 AM</sub>
 
 ## WIRED Science
-### [AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI](https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/)
-Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.
-<sub>Dec 4, 5:30 AM</sub>
+### [Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is](https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/)
+The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.
+<sub>Dec 5, 7:00 AM</sub>
 
 ## WIRED Business
 ### [Jensen Huang’s Testimony Was an Embarrassment](https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/)
@@ -51,14 +51,14 @@ The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congre
 <sub>Dec 4, 11:00 AM</sub>
 
 ## The New Yorker
-### [Jensen Huang’s Week on Capitol Hill](https://www.newyorker.com/news/the-lede/jensen-huangs-week-on-capitol-hill)
-As the embattled Nvidia C.E.O. got interrogated by Congress, President Trump insisted that Huang was like “Babe Ruth, whether you like it or not.”
-<sub>Dec 3, 6:02 PM</sub>
+### [The Path to Power in Israel](https://www.newyorker.com/news/the-lede/the-path-to-power-in-israel)
+Gadi Eisenkot’s politics of compromise may help him finally displace Netanyahu.
+<sub>Dec 5, 12:02 PM</sub>
 
 ## New York Mag The Cut
-### [Dakota Johnson and MGK Are Taylor Swift–Approved](http://www.thecut.com/article/dakota-johnson-and-mgk-are-taylor-swiftapproved.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-You know things are getting serious when she invites you to the Chiefs box.
-<sub>Dec 4, 12:04 PM</sub>
+### [Gift of the Day: A Colorful Windbreaker They’ll Wear on Repeat](http://www.thecut.com/article/gift-of-the-day-athleta-jacket.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+Simple and stylish.
+<sub>Dec 5, 9:00 AM</sub>
 
 ## New York Mag Curbed
 ### [Good Chintz, a Better Balcony, and Great Casements](http://www.curbed.com/article/best-nyc-apartments-for-rent-december-4-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
@@ -66,11 +66,11 @@ This week’s worth-it New York City apartment listings.
 <sub>Dec 4, 7:00 AM</sub>
 
 ## Fox59
-### [Docs: Columbus man molested 7-year-old](https://fox59.com/news/docs-columbus-man-molested-7-year-old/)
-COLUMBUS, Ind. -- Police have arrested a Columbus man accused of molesting a child. According to court documents, Benjamin Hubbard faces two counts of child molesting, with one being a Level 1 Felony and the other being…
-<sub>Dec 4, 10:27 AM</sub>
+### [1 dead, 5 injured after 3 vehicle crash in Bartholomew County](https://fox59.com/news/1-dead-5-injured-after-3-vehicle-crash-in-bartholomew-county/)
+BARTHOLOMEW COUNTY, Ind. — One person is dead and five others are injured following a crash in Bartholomew County on Saturday morning. According to the Bartholomew County Sheriff's Office, around 9.06 a.m., deputies were…
+<sub>Dec 5, 12:03 PM</sub>
 
 ## Mirror Indy
-### [East side faith, community leaders demand city halt data center tax breaks](https://mirrorindy.org/east-side-faith-community-leaders-demand-city-halt-data-center-tax-breaks/)
-DC Blox announced Wednesday that it pulled its request for a tax abatement for the data center project on the east side. Community and faith leaders said this is a win, but the fight is far from over. The post East side…
-<sub>Dec 4, 1:03 PM</sub>
+### [Visit the Mirror Indy merch shop](https://mirrorindy.org/holiday-gift-guide-indianapolis-mirror-indy/)
+Find photo prints, tote bags, a puzzle and art from Indianapolis creatives — and support local journalism, too. The post Visit the Mirror Indy merch shop appeared first on Mirror Indy .
+<sub>Dec 4, 2:22 PM</sub>
