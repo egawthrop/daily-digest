@@ -1,76 +1,76 @@
 # The Daily Digest
 
-_Monday, December 7, 2026 — generated 6:39 PM EST_
+_Wednesday, December 9, 2026 — generated 7:53 PM EST_
 
 ## NYT
-### [Vance Defends Jensen Huang and Calls on Congress to Strengthen Export Controls](https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html)
-Vice President JD Vance, who has deep ties to Silicon Valley, played a key role in the reinstatement of Mr. Huang as the head of Nvidia.
-<sub>Dec 7, 5:16 PM</sub>
+### [Top Commander Pushed for More Planning in Secret Message Before War](https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html)
+The leader of U.S. forces in the Middle East laid out the risks of attacking Iran without clearer goals for what would come afterward. “Otherwise, we risk being left in a position that could be ugly,” he wrote.
+<sub>Dec 9, 6:04 PM</sub>
 
 ## NPR
-### [Federal court blocks Trump administration's posting of unredacted 'USAID files'](https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid)
-That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.
-<sub>Dec 7, 5:59 PM</sub>
+### [Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker](https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary)
+In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.
+<sub>Dec 9, 6:47 PM</sub>
 
 ## WaPo Politics
 _Couldn't load this source: Remote end closed connection without response_
 
 ## BBC News
-### [UK social media ban for under-16s to start on 26 May](https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss)
-The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.
-<sub>Dec 7, 5:30 PM</sub>
+### [Authorities warn adding BBC levy to council tax could see non-payment rise](https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss)
+Andy Burnham says during Prime Minister's Questions he was open to various options to fund the BBC, including adding a fixed charge to household bills or council tax.
+<sub>Dec 9, 5:27 PM</sub>
 
 ## The Guardian
-### [How Guy Fieri the wolf could revolutionize our understanding of animal elders](https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research)
-Most wolves’ lives are short. But one long-lived male, with white tufts of fur on his head, points to intriguing new possibilities The life of a wolf in North America is nasty, brutish and short. If they’re not shot, tra…
-<sub>Dec 7, 2:00 PM</sub>
+### [Poor sleep is bad for your health. Here’s how to start sleeping better](https://www.theguardian.com/wellness/2026/dec/09/how-to-start-sleeping-better-experts)
+Experts share how to get a better night’s rest and why sleep is key to maintaining good health and overall wellbeing Tell us: what are the unusual ways you get together with friends? Good sleep, like productive work meet…
+<sub>Dec 9, 3:57 PM</sub>
 
 ## Al Jazeera
-### [Trump threatens Ukraine aid, military shift over budget row with Democrats](https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss)
-Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations.
-<sub>Dec 7, 5:59 PM</sub>
+### [Who are the foreign military contractors operating in eastern DRC?](https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss)
+UN experts have documented the involvement of foreign contractors in military operations alongside Congolese forces.
+<sub>Dec 9, 7:06 PM</sub>
 
 ## Ars Technica
-### [Recovered files expose years of bar exam tampering in Arkansas](https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/)
-Alleged tampering went on for 5 years.
-<sub>Dec 7, 5:30 PM</sub>
+### [NASA's Mars Odyssey orbiter runs out of fuel after 25 years](https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/)
+"There is a time for many words, and there is also a time for sleep."
+<sub>Dec 9, 6:04 PM</sub>
 
 ## WIRED Backchannel
-### [The Potential Case—Sorry, Cases—Against Jensen Huang](https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/)
-Revelations in the Nvidia CEO’s congressional testimony, combined with a late SEC filing, add up to an incredible amount of legal exposure for Huang. WIRED digs in.
-<sub>Dec 7, 6:00 AM</sub>
+### [Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of](https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/)
+Maybe it’s an antifa cell. Maybe it’s a Trump administration psyop. One thing is for certain: The prosecution of the Turtle Island Liberation Front is the future.
+<sub>Dec 9, 6:00 AM</sub>
 
 ## WIRED Science
-### [NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy](https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/)
-Some astronomers were brought to tears by the new images, which they say show how “extraordinarily beautiful the universe really is.”
-<sub>Dec 7, 4:50 PM</sub>
+### [OpenAI ‘Power Users’ Are Driving Up Water and Energy Use](https://www.wired.com/story/openai-power-users-water-and-energy-use/)
+A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.
+<sub>Dec 9, 4:00 PM</sub>
 
 ## WIRED Business
-### [The Potential Case—Sorry, Cases—Against Jensen Huang](https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/)
-Revelations in the Nvidia CEO’s congressional testimony, combined with a late SEC filing, add up to an incredible amount of legal exposure for Huang. WIRED digs in.
-<sub>Dec 7, 6:00 AM</sub>
+### [Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal](https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/)
+In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.
+<sub>Dec 9, 5:45 PM</sub>
 
 ## The New Yorker
-### [Big Game: The Barrow Whalers](https://www.newyorker.com/magazine/2026/12/14/big-game)
-In the Arctic Circle, a high-school football team flies hundreds of miles to play its closest opponent. When the players aren’t scrimmaging, they’re goofing around on the permafrost in A.T.V.s or out catching whales.
-<sub>Dec 7, 6:00 AM</sub>
+### [Washington Readies for Senator A.O.C.](https://www.newyorker.com/news/the-lede/washington-readies-for-senator-aoc)
+Alexandria Ocasio-Cortez says that she chose to run for the Senate rather than the Presidency because she wasn’t ready to leave New York—but also because she believes that it’s a better way to change American law.
+<sub>Dec 9, 10:26 AM</sub>
 
 ## New York Mag The Cut
-### [Cindy Crawford Would Like Some Space to Grieve](http://www.thecut.com/article/cindy-crawford-would-like-space-to-grieve-presley-gerber.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-“If you see me out in the world, please don’t ask me how I’m doing,” she wrote after losing her 27-year-old son, Presley Gerber.
-<sub>Dec 7, 5:39 PM</sub>
+### [Was ‘Bad Romance’ on Zendaya’s Spotify Wrapped?](http://www.thecut.com/article/zendaya-remixed-lady-gaga-at-the-dune-part-three-premiere.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+Ra-ra-ah-ah-ah. Roma-roma-ma. Zendaya, ooh, ya-ya.
+<sub>Dec 9, 4:55 PM</sub>
 
 ## New York Mag Curbed
-### [Trump’s Dollar General Acropolis](http://www.curbed.com/article/trump-kennedy-center-lincoln-memorial-corinthian-column-fever-dream.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-His latest idea for the Kennedy Center has no purpose beyond covering up its modernist façade.
-<sub>Dec 7, 4:54 PM</sub>
+### [From the Developers Who Brought Us One Vanderbilt … Two Vanderbilt](http://www.curbed.com/article/a-new-supertall-is-coming-to-midtown.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+With the conclusion of a bitter legal fight between Aby Rosen and SL Green, a new office supertall’s coming to midtown.
+<sub>Dec 9, 12:34 PM</sub>
 
 ## Fox59
-### [Woman killed in domestic related shooting on Indy's far east side](https://fox59.com/news/indycrime/impd-1-dead-after-far-east-side-shooting/)
-INDIANAPOLIS -- A woman is dead following an apparent domestic-related deadly shooting at an apartment complex on Indy’s far east side. Police are still investigating what led to the shooting, but it didn’t take long for…
-<sub>Dec 7, 9:56 AM</sub>
+### [Suspected measles patient visits Carmel CVS; store temporarily shut down](https://fox59.com/news/suspected-measles-patient-visits-carmel-cvs-store-shut-down/)
+CARMEL, Ind. — A CVS in Carmel was closed on Wednesday after a suspected measles patient visited the store. According to a statement from a CVS spokesperson, the Hamilton County Health Department requested the company te…
+<sub>Dec 9, 6:41 PM</sub>
 
 ## Mirror Indy
-### [Central State cemetery transfer could help uncover hospital’s past](https://mirrorindy.org/indianapolis-central-state-hospital-cemetery-transfer-history-opportunity/)
-Mirror Indy spoke to medical museum director about potential Indy, Wayne Township deal. The post Central State cemetery transfer could help uncover hospital’s past appeared first on Mirror Indy .
-<sub>Dec 7, 4:22 PM</sub>
+### [What Indy’s council wants to do about Flock](https://mirrorindy.org/indianapolis-alpr-flock-council-regulations-impd-proposal/)
+Councilors proposed expanded reporting requirements. IMPD wants fewer changes. The post What Indy’s council wants to do about Flock appeared first on Mirror Indy .
+<sub>Dec 9, 3:30 PM</sub>
