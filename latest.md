@@ -1,39 +1,39 @@
 # The Daily Digest
 
-_Wednesday, December 9, 2026 — generated 7:53 PM EST_
+_Thursday, December 10, 2026 — generated 10:12 PM EST_
 
 ## NYT
-### [Top Commander Pushed for More Planning in Secret Message Before War](https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html)
-The leader of U.S. forces in the Middle East laid out the risks of attacking Iran without clearer goals for what would come afterward. “Otherwise, we risk being left in a position that could be ugly,” he wrote.
-<sub>Dec 9, 6:04 PM</sub>
+### [Netanyahu Is Out. What Now?](https://www.nytimes.com/video/podcasts/the-daily/100000011338571/netanyahu-is-out-what-now.html)
+In this episode of “The Call,” the host Natalie Kitroeff speaks with The Times’s Jerusalem Bureau Chief David Halbfinger following newly elected Prime Minister Gadi Eisenkot’s historic victory over Benjamin Netanyahu.
+<sub>Dec 10, 8:56 PM</sub>
 
 ## NPR
-### [Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker](https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary)
-In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.
-<sub>Dec 9, 6:47 PM</sub>
+### [A Birmingham exhibit highlights the 'sacred' U.S. history that exists beyond museums](https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham)
+The creator of an outdoor art exhibit in Birmingham, Ala., wants the public to think about what historical sites — even those that seem ordinary — are worth preserving.
+<sub>Dec 10, 5:40 PM</sub>
 
 ## WaPo Politics
 _Couldn't load this source: Remote end closed connection without response_
 
 ## BBC News
-### [Authorities warn adding BBC levy to council tax could see non-payment rise](https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss)
-Andy Burnham says during Prime Minister's Questions he was open to various options to fund the BBC, including adding a fixed charge to household bills or council tax.
-<sub>Dec 9, 5:27 PM</sub>
+### [Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)
+The former military chief vowed to "change the course" of the country after replacing Israel's longest-serving prime minister.
+<sub>Dec 10, 7:11 PM</sub>
 
 ## The Guardian
-### [Poor sleep is bad for your health. Here’s how to start sleeping better](https://www.theguardian.com/wellness/2026/dec/09/how-to-start-sleeping-better-experts)
-Experts share how to get a better night’s rest and why sleep is key to maintaining good health and overall wellbeing Tell us: what are the unusual ways you get together with friends? Good sleep, like productive work meet…
-<sub>Dec 9, 3:57 PM</sub>
+### [We diet and exercise to live longer. The biggest threat to our lifespans gets much less attention](https://www.theguardian.com/wellness/ng-interactive/2026/dec/10/supplements-climate-crisis)
+Our approach to longevity focuses on individual agency and direct control of our own habits and behaviors, but doesn’t consider larger forces like the climate emergency By the time I turned 50, everyone around me seemed…
+<sub>Dec 10, 7:00 AM</sub>
 
 ## Al Jazeera
-### [Who are the foreign military contractors operating in eastern DRC?](https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss)
-UN experts have documented the involvement of foreign contractors in military operations alongside Congolese forces.
-<sub>Dec 9, 7:06 PM</sub>
+### [Salman Rushdi attacker gets 10 more years for aiding Hezbollah](https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss)
+Hadi Matar was found guilty for acting on behalf of Hezbollah, a US-designated terrorist organisation.
+<sub>Dec 10, 9:23 PM</sub>
 
 ## Ars Technica
-### [NASA's Mars Odyssey orbiter runs out of fuel after 25 years](https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/)
-"There is a time for many words, and there is also a time for sleep."
-<sub>Dec 9, 6:04 PM</sub>
+### [NIH director says "Havana syndrome" research was manipulated, unethical](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/)
+Jay Bhattacharya says another investigation will be conducted outside NIH.
+<sub>Dec 10, 5:31 PM</sub>
 
 ## WIRED Backchannel
 ### [Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of](https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/)
@@ -46,31 +46,31 @@ A new report reveals the resource cost of individual queries, but the company st
 <sub>Dec 9, 4:00 PM</sub>
 
 ## WIRED Business
-### [Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal](https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/)
-In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.
-<sub>Dec 9, 5:45 PM</sub>
+### [The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle](https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/)
+Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.
+<sub>Dec 10, 7:00 PM</sub>
 
 ## The New Yorker
-### [Washington Readies for Senator A.O.C.](https://www.newyorker.com/news/the-lede/washington-readies-for-senator-aoc)
-Alexandria Ocasio-Cortez says that she chose to run for the Senate rather than the Presidency because she wasn’t ready to leave New York—but also because she believes that it’s a better way to change American law.
-<sub>Dec 9, 10:26 AM</sub>
+### [The Twilight of the Trump Enablers](https://www.newyorker.com/news/letter-from-trumps-washington/the-twilight-of-the-trump-enablers)
+As Mitch McConnell and other Trump-ambivalent Republicans leave the Senate, never forget that they could have stopped Trump’s worst excesses. They chose not to.
+<sub>Dec 10, 6:17 PM</sub>
 
 ## New York Mag The Cut
-### [Was ‘Bad Romance’ on Zendaya’s Spotify Wrapped?](http://www.thecut.com/article/zendaya-remixed-lady-gaga-at-the-dune-part-three-premiere.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-Ra-ra-ah-ah-ah. Roma-roma-ma. Zendaya, ooh, ya-ya.
-<sub>Dec 9, 4:55 PM</sub>
+### [Luigi Mangione Got Another Suit Moment](http://www.thecut.com/article/luigi-mangione-got-another-suit-moment.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+His team won a motion for a formal outfit but lost its double-jeopardy push.
+<sub>Dec 10, 3:25 PM</sub>
 
 ## New York Mag Curbed
-### [From the Developers Who Brought Us One Vanderbilt … Two Vanderbilt](http://www.curbed.com/article/a-new-supertall-is-coming-to-midtown.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-With the conclusion of a bitter legal fight between Aby Rosen and SL Green, a new office supertall’s coming to midtown.
-<sub>Dec 9, 12:34 PM</sub>
+### [At the Old Florent Space, We’ll Get Live Music and Corporate Parties](http://www.curbed.com/article/florent-meatpacking-space-new-record-shop-event-space-opening.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+Plus records, books, cocktails, and coffee.
+<sub>Dec 10, 3:10 PM</sub>
 
 ## Fox59
-### [Suspected measles patient visits Carmel CVS; store temporarily shut down](https://fox59.com/news/suspected-measles-patient-visits-carmel-cvs-store-shut-down/)
-CARMEL, Ind. — A CVS in Carmel was closed on Wednesday after a suspected measles patient visited the store. According to a statement from a CVS spokesperson, the Hamilton County Health Department requested the company te…
-<sub>Dec 9, 6:41 PM</sub>
+### [Prosecutor's office: Man who shot at police at Indianapolis McDonald's sentenced to 42 years in prison](https://fox59.com/news/prosecutors-office-man-who-shot-at-police-at-indianapolis-mcdonalds-sentenced-to-42-years-in-prison/)
+INDIANAPOLIS — A man who shot at police at an Indianapolis McDonald's last year has been sentenced to 42 years in prison. According to a release from the Marion County Prosecutor's Office, Brian Edwards pleaded guilty to…
+<sub>Dec 10, 7:04 PM</sub>
 
 ## Mirror Indy
-### [What Indy’s council wants to do about Flock](https://mirrorindy.org/indianapolis-alpr-flock-council-regulations-impd-proposal/)
-Councilors proposed expanded reporting requirements. IMPD wants fewer changes. The post What Indy’s council wants to do about Flock appeared first on Mirror Indy .
-<sub>Dec 9, 3:30 PM</sub>
+### [Flood forces 80-year-old Ravenswood resident into assisted living](https://mirrorindy.org/flood-forces-80-year-old-ravenswood-resident-into-assisted-living/)
+One senior makes peace with an early, chaotic goodbye to her neighborhood and home. The post Flood forces 80-year-old Ravenswood resident into assisted living appeared first on Mirror Indy .
+<sub>Dec 10, 5:12 PM</sub>
