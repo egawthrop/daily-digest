@@ -1,44 +1,44 @@
 # The Daily Digest
 
-_Sunday, December 13, 2026 — generated 8:51 PM EST_
+_Tuesday, December 15, 2026 — generated 2:27 AM EST_
 
 ## NYT
-### [Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi](https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html)
-Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.
-<sub>Dec 13, 5:44 PM</sub>
+### [Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.](https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html)
+Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.
+<sub>Dec 14, 6:06 PM</sub>
 
 ## NPR
-### [After 8 days on the lam in an Indian forest, an escaped tiger has been captured](https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india)
-The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.
-<sub>Dec 13, 5:28 PM</sub>
+### [Supreme Court leaves in place laws requiring Ten Commandments in public schools](https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments)
+The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version.
+<sub>Dec 14, 5:01 PM</sub>
 
 ## WaPo Politics
 _Couldn't load this source: Remote end closed connection without response_
 
 ## BBC News
-### [Burnham will call out Putin if he joins G20 via video](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)
-The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.
-<sub>Dec 13, 8:18 PM</sub>
+### [Social care failings in England enough to make blood boil, says government review](https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss)
+Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.
+<sub>Dec 15, 2:03 AM</sub>
 
 ## The Guardian
-### [As a feminist atheist, I never dreamed that my daughter would become an evangelical Christian. Had I lost her for ever?](https://www.theguardian.com/lifeandstyle/2026/dec/13/clare-clark-feminist-atheist-never-dreamed-daughter-evangelical-christian-lost-for-ever)
-I was dismayed when Flora declared she had found God. Could we learn to live with our differences? I was driving my daughter back to university. It was usually a fun journey; we would chat about everything and laugh. Flo…
-<sub>Dec 13, 7:00 AM</sub>
+### [How Bristol became Europe’s ketamine capital: ‘It was like an octopus, slowly suffocating me’](https://www.theguardian.com/society/2026/dec/15/how-bristol-became-europes-ketamine-capital-it-was-like-an-octopus-slowly-suffocating-me)
+The deadly drug has become so prolific in the south-west of England that it is sometimes known as ‘Bristol Crystal’. Why has ketamine use soared there – and what can it tell us about this growing international crisis? Fr…
+<sub>Dec 15, 12:00 AM</sub>
 
 ## Al Jazeera
-### [Democrats announce Philadelphia as pick for 2028 presidential convention](https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention?traffic_source=rss)
-The Democratic National Committee said the 'diverse city' would represent the 'broad coalition' it hopes to build.
-<sub>Dec 13, 7:50 PM</sub>
+### [Full speech: Putin tells G20 Ukraine war was not an ‘invasion’](https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss)
+The Russian president says sanctions on Moscow have brought 'deindustrialisation to Europe'.
+<sub>Dec 15, 2:03 AM</sub>
 
 ## Ars Technica
-### [El Niños can trigger disease outbreaks. Can surveillance get ahead of it?](https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/)
-As "Super El Niño” breaks records, an early-warning model can help detect disease.
-<sub>Dec 13, 7:05 AM</sub>
+### [One of the most critical Windows vulnerabilities ever keeps getting hammered](https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/)
+The NemesIIS fallout is still very much in play.
+<sub>Dec 14, 4:38 PM</sub>
 
 ## WIRED Backchannel
-### [Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of](https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/)
-Maybe it’s an antifa cell. Maybe it’s a Trump administration psyop. One thing is for certain: The prosecution of the Turtle Island Liberation Front is the future.
-<sub>Dec 9, 6:00 AM</sub>
+### [The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump](https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/)
+Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.
+<sub>Dec 14, 6:00 AM</sub>
 
 ## WIRED Science
 ### [In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question](https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/)
@@ -46,31 +46,31 @@ Maybe it’s an antifa cell. Maybe it’s a Trump administration psyop. One thin
 <sub>Dec 13, 5:00 AM</sub>
 
 ## WIRED Business
-### [It’s Time for Nvidia to Grow Up—for Better or Worse](https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/)
-Current and former employees described the multitrillion-dollar company as having messy and outdated internal processes.
-<sub>Dec 11, 11:50 AM</sub>
+### [The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It](https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/)
+After weeks of outrage, Chipotle has ditched a new clamshell grill design that has been an uncontroversial staple of McDonald’s, Chili’s, and other fast-food restaurants for years.
+<sub>Dec 14, 6:36 PM</sub>
 
 ## The New Yorker
-### [Presidential Power After Trump](https://www.newyorker.com/magazine/2026/12/21/presidential-power-after-trump)
-Bipartisan steps that could be taken to prevent a future President from reprising Trump’s abuses are no mystery. Will the new Congress act?
-<sub>Dec 13, 6:00 AM</sub>
+### [The General Behind the Ayatollah](https://www.newyorker.com/news/the-lede/the-general-behind-the-ayatollah)
+Mohsen Rezaei, a former child shepherd who led Iran’s Revolutionary Guard Corps, has become a pivotal player in peace with the United States.
+<sub>Dec 14, 6:00 AM</sub>
 
 ## New York Mag The Cut
-### [J.K. Rowling Is Skipping the Harry Potter Red Carpet Due to ‘Family Stuff’](http://www.thecut.com/article/j-k-rowling-is-skipping-the-harry-potter-red-carpet.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-Rowling will miss the world premiere of the new Harry Potter TV show due to “family stuff.”
-<sub>Dec 13, 2:39 PM</sub>
+### [How This Artist’s Caribbean Roots Helped Shape Her Eye for Beauty](http://www.thecut.com/article/this-artists-caribbean-roots-shaped-her-eye-for-beauty.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+Naima Bremer discusses her inspirations behind her signature glam.
+<sub>Dec 14, 5:26 PM</sub>
 
 ## New York Mag Curbed
-### [The Noho Sistine Chapel](http://www.curbed.com/article/noho-loft-simone-bodmer-turner-ceiling.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-Even the ceiling in an art collector’s loft is a masterpiece.
-<sub>Dec 12, 7:00 AM</sub>
+### [Hundreds of Musicians Are Evicted From Their Gowanus Music Building](http://www.curbed.com/article/gowanus-douglass-street-music-studios-eviction.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+The 94-room complex on Douglass Street is slated to become a 14-story residential development
+<sub>Dec 14, 5:38 PM</sub>
 
 ## Fox59
-### [19-year-old dead after shooting at College Mall near Indiana University](https://fox59.com/news/police-investigating-an-active-shooter-at-college-mall-near-indiana-university/)
-BLOOMINGTON, Ind. — Indiana University Police and Public Safety officers are investigating a fatal shooting that occurred at College Mall in Bloomington near campus. According to the Bloomington Police Department, a 19-y…
-<sub>Dec 13, 5:24 PM</sub>
+### [Forecasts show a chilly week ahead](https://fox59.com/weather/weather-blog/forecasts-show-a-chilly-week-ahead/)
+It has been a chilly, soggy and dreary start to the workweek across central Indiana, with the vast majority of the region seeing snow or a mixture of rain and snow throughout the first half of the day. While we will see…
+<sub>Dec 14, 4:35 PM</sub>
 
 ## Mirror Indy
-### [Nearly half of Indiana’s recently elected school board candidates ran without party affiliations](https://mirrorindy.org/nearly-half-of-indianas-recently-elected-school-board-candidates-ran-without-party-affiliations/)
-Republicans won more than 300 seats statewide, but candidates without party affiliations still accounted for the largest share of November’s winners. The post Nearly half of Indiana’s recently elected school board candid…
-<sub>Dec 11, 4:16 PM</sub>
+### [Democratic Beech Grove mayor announces 2027 bid](https://mirrorindy.org/beech-grove-2027-indiana-election-announcement-mayor-jim-coffman-southside/)
+Jim Coffman has been mayor of the southside city since 2024. The post Democratic Beech Grove mayor announces 2027 bid appeared first on Mirror Indy .
+<sub>Dec 14, 3:24 PM</sub>
