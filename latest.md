@@ -1,39 +1,39 @@
 # The Daily Digest
 
-_Thursday, December 17, 2026 — generated 11:22 AM EST_
+_Friday, December 18, 2026 — generated 12:30 PM EST_
 
 ## NYT
-### [U.S. Population Grows at Slowest Rate in History, Census Numbers Show](https://www.nytimes.com/2026/12/17/us/census-us-population.html)
-The low number was fueled by a plunge in immigration. For the first time since the 1930s, more people left the country than arrived.
-<sub>Dec 17, 10:47 AM</sub>
+### [Live Updates: Mamdani and Hochul Attend Liang Jiecai’s Funeral](https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral)
+Crowds turned out in Brooklyn to mourn the 42-year-old chef, who was fatally beaten on a subway platform last month. Mayor Zohran Mamdani and Gov. Kathy Hochul were expected to speak.
+<sub>Dec 18, 10:52 AM</sub>
 
 ## NPR
-### [After taking abortion pills, most who go to the doctor want to be sure it worked](https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher)
-A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.
-<sub>Dec 17, 11:00 AM</sub>
+### [In the fight over the Epstein files, Thomas Massie gets the last word over Trump](https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override)
+The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.
+<sub>Dec 18, 10:26 AM</sub>
 
 ## WaPo Politics
 _Couldn't load this source: Remote end closed connection without response_
 
 ## BBC News
-### [Watch: Key measures in Burnham's 10-year plan](https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss)
-The BBC's chief political correspondent Henry Zeffman explains what some of the key measures of the 10-year plan are.
-<sub>Dec 17, 9:49 AM</sub>
+### [Britain can't be a 'museum state', says Burnham on Lords plans](https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss)
+The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a "distraction".
+<sub>Dec 18, 11:03 AM</sub>
 
 ## The Guardian
-### [‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos](https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos)
-Take a deep dive into four panoramas taken by the Nancy Grace Roman space telescope’s 300-megapixel camera Nasa has released a series of images of the universe from its new high-powered telescope that are unfathomably la…
-<sub>Dec 17, 3:55 AM</sub>
+### [The 50 best albums of 2026 – Laura Snapes, Ben Beaumont-Thomas and Alexis Petridis answer your questions – live](https://www.theguardian.com/music/live/2026/dec/17/the-50-best-albums-of-2026-laura-snapes-ben-beaumont-thomas-and-alexis-petridis-answer-your-questions)
+From how the list is made to what to buy the music lover in your life, our experts are answering your questions now. Ask a question: log in or sign up here mulldoon84 asks : In pulling together the list, have you used th…
+<sub>Dec 18, 12:25 PM</sub>
 
 ## Al Jazeera
-### [Former Kosovo prime minister slaps lawmaker in parliament](https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss)
-Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a session in parliament.
-<sub>Dec 17, 11:16 AM</sub>
+### [Belgian forgery investigators seize thousands of artworks](https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss)
+Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.
+<sub>Dec 18, 12:04 PM</sub>
 
 ## Ars Technica
-### [Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app](https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/)
-Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.
-<sub>Dec 17, 9:10 AM</sub>
+### [Credit card skimmer attacks on e-commerce sites are back in a big way](https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/)
+A raft of reports document that more than 100 sites have been infected in recent weeks.
+<sub>Dec 18, 12:23 PM</sub>
 
 ## WIRED Backchannel
 ### [‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s](https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/)
@@ -41,36 +41,36 @@ The actor caught backlash for her recent ads with the telehealth company after p
 <sub>Dec 15, 11:42 AM</sub>
 
 ## WIRED Science
-### [A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form](https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/)
-The galaxy’s stars appear to be made up largely of light elements, upending the assumption that newer celestial bodies come together by relying on heavier atoms.
-<sub>Dec 17, 6:30 AM</sub>
+### [The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert](https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/)
+Sand and water have more in common than you may think.
+<sub>Dec 18, 6:30 AM</sub>
 
 ## WIRED Business
-### [TikTok Hit With Record $2 Billion Fine for Addictive Design](https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/)
-The European Commission says the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults.
-<sub>Dec 17, 8:10 AM</sub>
+### [A Kill Switch for AI Chips Is a Security Nightmare](https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/)
+The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.
+<sub>Dec 18, 11:00 AM</sub>
 
 ## The New Yorker
-### [The Messy Politics of Liang Jiecai’s Killing](https://www.newyorker.com/news/the-lede/the-messy-politics-of-liang-jiecais-killing)
-Among Asian Americans, the deadly beating of a Chinese immigrant by Black kids has provoked reactions that are as varied as the community itself.
-<sub>Dec 16, 6:00 AM</sub>
+### [Trump’s All-American, Super-Intelligent Branding Strategy](https://www.newyorker.com/news/the-lede/trumps-all-american-super-intelligent-branding-strategy)
+The Trump Administration has attempted to rename everything from the Gulf of Mexico to friendly fire. Is it such a bad idea?
+<sub>Dec 18, 6:00 AM</sub>
 
 ## New York Mag The Cut
-### [‘Am I Wrong to Want a Monogamous Relationship?’](http://www.thecut.com/article/ask-tefi-monogamous-queer-relationship-advice.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-You’re not “unevolved” because you know what you want.
-<sub>Dec 17, 8:00 AM</sub>
+### [Justin Timberlake Says He Was Abused As a 3-Year-Old](http://www.thecut.com/article/justin-timberlake-abused-as-three-year-old.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+“I remember this feeling of heartbreak.”
+<sub>Dec 18, 9:50 AM</sub>
 
 ## New York Mag Curbed
-### [The Look Book Goes to a Public-Sector Holiday Party](http://www.curbed.com/article/new-york-city-civial-servant-holiday-party-photos.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-For the fourth year, hundreds of city civil servants crammed into T. J. Byrnes for a festive office gathering blocks from City Hall.
-<sub>Dec 17, 7:00 AM</sub>
+### [The Millionaire’s Holdout on Billionaires’ Row](http://www.curbed.com/article/vanderbilt-house-billionaires-row-preservation-demolition-holdout.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+An 1891 mansion built for a Vanderbilt heir is, most likely, in its last days.
+<sub>Dec 18, 7:00 AM</sub>
 
 ## Fox59
-### [Indy man accused of murder after finding victim inside his ex-girlfriend's apartment](https://fox59.com/news/indy-man-accused-of-murder-after-finding-victim-inside-his-ex-girlfriends-apartment/)
-INDIANAPOLIS — An Indianapolis man is accused of murder following a deadly shooting at an apartment complex on Indy’s northeast side. According to court records, the victim came to the Fallwood Apartments to visit a woma…
-<sub>Dec 16, 4:08 PM</sub>
+### [Indiana Court of Appeals overturns Richard Allen conviction, says Allen is 'entitled to' new trial](https://fox59.com/delphi-trial/indiana-court-of-appeals-overturns-richard-allen-conviction-says-allen-is-entitled-to-new-trial/)
+INDIANAPOLIS -- The Indiana Court of Appeals has officially overturned the conviction of Richard Allen, stating the court's belief that Allen's confessions "should not have been admitted at trial." As such, the court als…
+<sub>Dec 18, 9:32 AM</sub>
 
 ## Mirror Indy
-### [Measles cases continue to spread throughout Indiana](https://mirrorindy.org/measles-cases-indiana-lagrange-adams-allen/)
-The state’s outbreak is clustered in three northeastern counties — LaGrange, Adams and Allen. The post Measles cases continue to spread throughout Indiana appeared first on Mirror Indy .
-<sub>Dec 17, 6:00 AM</sub>
+### [Stop at this new sandwich shop in Mass Ave on your lunch break](https://mirrorindy.org/new-iltalian-sandwich-shop-mass-ave/)
+Chef Ricky Martinez’ Presto Schiacciateria, which blends Mexican and Italian, has been three years in the making. The post Stop at this new sandwich shop in Mass Ave on your lunch break appeared first on Mirror Indy .
+<sub>Dec 18, 12:18 PM</sub>
