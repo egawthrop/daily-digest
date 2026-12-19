@@ -1,39 +1,39 @@
 # The Daily Digest
 
-_Friday, December 18, 2026 — generated 12:30 PM EST_
+_Saturday, December 19, 2026 — generated 10:28 AM EST_
 
 ## NYT
-### [Live Updates: Mamdani and Hochul Attend Liang Jiecai’s Funeral](https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral)
-Crowds turned out in Brooklyn to mourn the 42-year-old chef, who was fatally beaten on a subway platform last month. Mayor Zohran Mamdani and Gov. Kathy Hochul were expected to speak.
-<sub>Dec 18, 10:52 AM</sub>
+### [Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.](https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html)
+Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.
+<sub>Dec 19, 8:31 AM</sub>
 
 ## NPR
-### [In the fight over the Epstein files, Thomas Massie gets the last word over Trump](https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override)
-The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.
-<sub>Dec 18, 10:26 AM</sub>
+### [These widows lost nearly everything. They want to ensure that never happens to others](https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya)
+In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.
+<sub>Dec 19, 6:58 AM</sub>
 
 ## WaPo Politics
 _Couldn't load this source: Remote end closed connection without response_
 
 ## BBC News
-### [Britain can't be a 'museum state', says Burnham on Lords plans](https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss)
-The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a "distraction".
-<sub>Dec 18, 11:03 AM</sub>
+### [Romania accuses Russia of attacking three cargo ships in Nato country's waters](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss)
+Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.
+<sub>Dec 19, 10:05 AM</sub>
 
 ## The Guardian
-### [The 50 best albums of 2026 – Laura Snapes, Ben Beaumont-Thomas and Alexis Petridis answer your questions – live](https://www.theguardian.com/music/live/2026/dec/17/the-50-best-albums-of-2026-laura-snapes-ben-beaumont-thomas-and-alexis-petridis-answer-your-questions)
-From how the list is made to what to buy the music lover in your life, our experts are answering your questions now. Ask a question: log in or sign up here mulldoon84 asks : In pulling together the list, have you used th…
-<sub>Dec 18, 12:25 PM</sub>
+### [‘It’s me but not me’: can AI give good beauty advice?](https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots)
+It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I open the AI system Claude on my phone browser, upload a…
+<sub>Dec 19, 7:00 AM</sub>
 
 ## Al Jazeera
-### [Belgian forgery investigators seize thousands of artworks](https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss)
-Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.
-<sub>Dec 18, 12:04 PM</sub>
+### [Liverpool vs Tottenham Hotspur LIVE: Premier League](https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss)
+Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.
+<sub>Dec 19, 9:30 AM</sub>
 
 ## Ars Technica
-### [Credit card skimmer attacks on e-commerce sites are back in a big way](https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/)
-A raft of reports document that more than 100 sites have been infected in recent weeks.
-<sub>Dec 18, 12:23 PM</sub>
+### [Trump aims to cement lax methane rules for oil and gas](https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/)
+The administration hopes to end a long battle over emissions from oilfield infrastructure.
+<sub>Dec 19, 7:15 AM</sub>
 
 ## WIRED Backchannel
 ### [‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s](https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/)
@@ -41,36 +41,36 @@ The actor caught backlash for her recent ads with the telehealth company after p
 <sub>Dec 15, 11:42 AM</sub>
 
 ## WIRED Science
-### [The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert](https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/)
-Sand and water have more in common than you may think.
-<sub>Dec 18, 6:30 AM</sub>
+### [The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing](https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/)
+The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.
+<sub>Dec 19, 5:00 AM</sub>
 
 ## WIRED Business
-### [A Kill Switch for AI Chips Is a Security Nightmare](https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/)
-The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.
-<sub>Dec 18, 11:00 AM</sub>
+### [Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case](https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/)
+The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets
+<sub>Dec 18, 6:41 PM</sub>
 
 ## The New Yorker
-### [Trump’s All-American, Super-Intelligent Branding Strategy](https://www.newyorker.com/news/the-lede/trumps-all-american-super-intelligent-branding-strategy)
-The Trump Administration has attempted to rename everything from the Gulf of Mexico to friendly fire. Is it such a bad idea?
+### [A Mathematician on “the End of Math”](https://www.newyorker.com/news/q-and-a/a-mathematician-on-the-end-of-math)
+Artificial intelligence is transforming the field—but not necessarily in the ways we might think.
 <sub>Dec 18, 6:00 AM</sub>
 
 ## New York Mag The Cut
-### [Justin Timberlake Says He Was Abused As a 3-Year-Old](http://www.thecut.com/article/justin-timberlake-abused-as-three-year-old.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-“I remember this feeling of heartbreak.”
-<sub>Dec 18, 9:50 AM</sub>
+### [The 10 Most-Read Brooding Columns in 2026](http://www.thecut.com/article/best-brooding-columns-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+The stories from Kathryn Jezer-Morton’s series on parenting that most captured Cut readers’ attention this year.
+<sub>Dec 19, 6:00 AM</sub>
 
 ## New York Mag Curbed
-### [The Millionaire’s Holdout on Billionaires’ Row](http://www.curbed.com/article/vanderbilt-house-billionaires-row-preservation-demolition-holdout.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-An 1891 mansion built for a Vanderbilt heir is, most likely, in its last days.
-<sub>Dec 18, 7:00 AM</sub>
+### [Ayat is Fighting to Stay at Its East Village Location](http://www.curbed.com/article/ayat-suing-east-village-landlord.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+The Palestinian restaurant chain says its landlord is asking for double the rent to put up some tables and chairs.
+<sub>Dec 18, 2:05 PM</sub>
 
 ## Fox59
-### [Indiana Court of Appeals overturns Richard Allen conviction, says Allen is 'entitled to' new trial](https://fox59.com/delphi-trial/indiana-court-of-appeals-overturns-richard-allen-conviction-says-allen-is-entitled-to-new-trial/)
-INDIANAPOLIS -- The Indiana Court of Appeals has officially overturned the conviction of Richard Allen, stating the court's belief that Allen's confessions "should not have been admitted at trial." As such, the court als…
-<sub>Dec 18, 9:32 AM</sub>
+### [Indiana State Police investigating police shooting in Ellettsville](https://fox59.com/news/indiana-state-police-investigating-police-shooting-in-ellettsville/)
+MONROE COUNTY, Ind. — The Indiana State Police are investigating a police shooting in Ellettsville on Saturday morning. According to ISP, the investigation is underway after an officer-involved shooting at a laundromat.…
+<sub>Dec 19, 10:17 AM</sub>
 
 ## Mirror Indy
-### [Stop at this new sandwich shop in Mass Ave on your lunch break](https://mirrorindy.org/new-iltalian-sandwich-shop-mass-ave/)
-Chef Ricky Martinez’ Presto Schiacciateria, which blends Mexican and Italian, has been three years in the making. The post Stop at this new sandwich shop in Mass Ave on your lunch break appeared first on Mirror Indy .
-<sub>Dec 18, 12:18 PM</sub>
+### [Colts to shift training camp south of Eagle Creek Park](https://mirrorindy.org/indianapolis-colts-practice-field-eagle-creek-geisse-soccer-comp/)
+Some neighbors worry as Indy Parks gives up land for a new Colts practice field. The post Colts to shift training camp south of Eagle Creek Park appeared first on Mirror Indy .
+<sub>Dec 18, 2:07 PM</sub>
