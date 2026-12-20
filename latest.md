@@ -1,39 +1,39 @@
 # The Daily Digest
 
-_Saturday, December 19, 2026 — generated 10:28 AM EST_
+_Sunday, December 20, 2026 — generated 10:43 AM EST_
 
 ## NYT
-### [Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.](https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html)
-Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.
-<sub>Dec 19, 8:31 AM</sub>
+### [Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump](https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html)
+At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.
+<sub>Dec 20, 7:26 AM</sub>
 
 ## NPR
-### [These widows lost nearly everything. They want to ensure that never happens to others](https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya)
-In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.
-<sub>Dec 19, 6:58 AM</sub>
+### [Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine](https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine)
+Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.
+<sub>Dec 20, 9:12 AM</sub>
 
 ## WaPo Politics
 _Couldn't load this source: Remote end closed connection without response_
 
 ## BBC News
-### [Romania accuses Russia of attacking three cargo ships in Nato country's waters](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss)
-Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.
-<sub>Dec 19, 10:05 AM</sub>
+### [Tens of thousands of Hezbollah supporters stage mass protest in central Beirut](https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss)
+The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
+<sub>Dec 20, 9:38 AM</sub>
 
 ## The Guardian
-### [‘It’s me but not me’: can AI give good beauty advice?](https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots)
-It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I open the AI system Claude on my phone browser, upload a…
-<sub>Dec 19, 7:00 AM</sub>
+### [My brother needed a transplant. I had the ‘Rolls Royce of kidneys’ to donate. Would we get the happy ending we wanted?](https://www.theguardian.com/lifeandstyle/2026/dec/20/my-brother-needed-kidney-transplant-i-donated)
+After our double operation, I barely entertained the possibility that something might go wrong On a grey Sunday morning in Paris in November 2021, my brother Matthew called me with an update on his chronic kidney illness…
+<sub>Dec 20, 6:59 AM</sub>
 
 ## Al Jazeera
-### [Liverpool vs Tottenham Hotspur LIVE: Premier League](https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss)
-Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.
-<sub>Dec 19, 9:30 AM</sub>
+### [Rohingya ‘held for ransom’ on uninhabited Thai island](https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss)
+Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.
+<sub>Dec 20, 10:03 AM</sub>
 
 ## Ars Technica
-### [Trump aims to cement lax methane rules for oil and gas](https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/)
-The administration hopes to end a long battle over emissions from oilfield infrastructure.
-<sub>Dec 19, 7:15 AM</sub>
+### [What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.](https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/)
+Average global surface air temperature for an entire month was more than 2° Celsius.
+<sub>Dec 20, 7:05 AM</sub>
 
 ## WIRED Backchannel
 ### [‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s](https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/)
@@ -41,9 +41,9 @@ The actor caught backlash for her recent ads with the telehealth company after p
 <sub>Dec 15, 11:42 AM</sub>
 
 ## WIRED Science
-### [The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing](https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/)
-The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.
-<sub>Dec 19, 5:00 AM</sub>
+### [The US Has a Poop Problem, and Congress Just Made It Worse](https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/)
+BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.
+<sub>Dec 20, 6:30 AM</sub>
 
 ## WIRED Business
 ### [Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case](https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/)
@@ -51,14 +51,14 @@ The split verdict in the trial of a special forces soldier who made more than $4
 <sub>Dec 18, 6:41 PM</sub>
 
 ## The New Yorker
-### [A Mathematician on “the End of Math”](https://www.newyorker.com/news/q-and-a/a-mathematician-on-the-end-of-math)
-Artificial intelligence is transforming the field—but not necessarily in the ways we might think.
-<sub>Dec 18, 6:00 AM</sub>
+### [Can World Leaders Get a Grip on A.I.?](https://www.newyorker.com/magazine/2026/12/28/can-world-leaders-get-a-grip-on-ai)
+During much of the year, there have been calls for some sort of global guidelines on A.I. And all the people who might impose such rules were at the G-20 in Miami.
+<sub>Dec 20, 6:00 AM</sub>
 
 ## New York Mag The Cut
-### [The 10 Most-Read Brooding Columns in 2026](http://www.thecut.com/article/best-brooding-columns-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-The stories from Kathryn Jezer-Morton’s series on parenting that most captured Cut readers’ attention this year.
-<sub>Dec 19, 6:00 AM</sub>
+### [Get a Sneak Peak at Your Winter With These Horoscopes](http://www.thecut.com/article/winter-solstice-horoscopes-2026-full-moon-capricorn.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+The Winter Solstice and the start of Capricorn Season and the final full moon of 2026 are making for some totally unexpected vibes.
+<sub>Dec 20, 9:00 AM</sub>
 
 ## New York Mag Curbed
 ### [Ayat is Fighting to Stay at Its East Village Location](http://www.curbed.com/article/ayat-suing-east-village-landlord.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
@@ -66,8 +66,8 @@ The Palestinian restaurant chain says its landlord is asking for double the rent
 <sub>Dec 18, 2:05 PM</sub>
 
 ## Fox59
-### [Indiana State Police investigating police shooting in Ellettsville](https://fox59.com/news/indiana-state-police-investigating-police-shooting-in-ellettsville/)
-MONROE COUNTY, Ind. — The Indiana State Police are investigating a police shooting in Ellettsville on Saturday morning. According to ISP, the investigation is underway after an officer-involved shooting at a laundromat.…
+### [Robbery investigation leads to fatal police shooting in Monroe County](https://fox59.com/news/indiana-state-police-investigating-police-shooting-in-ellettsville/)
+MONROE COUNTY, Ind. — The Indiana State Police are investigating a police shooting in an Ellettsville laundromat on Saturday morning that left one male dead. According to ISP, the Monroe County Sheriff's Office was calle…
 <sub>Dec 19, 10:17 AM</sub>
 
 ## Mirror Indy
