@@ -1,39 +1,39 @@
 # The Daily Digest
 
-_Sunday, December 20, 2026 — generated 10:43 AM EST_
+_Monday, December 21, 2026 — generated 2:49 PM EST_
 
 ## NYT
-### [Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump](https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html)
-At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.
-<sub>Dec 20, 7:26 AM</sub>
+### [Trump Administration Proposes Paying Married Stay-at-Home Parents](https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html)
+The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with immigrant parents from the benefits.
+<sub>Dec 21, 11:07 AM</sub>
 
 ## NPR
-### [Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine](https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine)
-Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.
-<sub>Dec 20, 9:12 AM</sub>
+### [U.S. Soccer names Roberto Martínez as head coach of the men's national team](https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer)
+U.S. Soccer has announced Roberto Martínez as the next coach of the men's national team. He's taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Manchester United.
+<sub>Dec 21, 9:02 AM</sub>
 
 ## WaPo Politics
 _Couldn't load this source: Remote end closed connection without response_
 
 ## BBC News
-### [Tens of thousands of Hezbollah supporters stage mass protest in central Beirut](https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss)
-The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
-<sub>Dec 20, 9:38 AM</sub>
+### [Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life](https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss)
+Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.
+<sub>Dec 21, 2:25 PM</sub>
 
 ## The Guardian
-### [My brother needed a transplant. I had the ‘Rolls Royce of kidneys’ to donate. Would we get the happy ending we wanted?](https://www.theguardian.com/lifeandstyle/2026/dec/20/my-brother-needed-kidney-transplant-i-donated)
-After our double operation, I barely entertained the possibility that something might go wrong On a grey Sunday morning in Paris in November 2021, my brother Matthew called me with an update on his chronic kidney illness…
-<sub>Dec 20, 6:59 AM</sub>
+### [Trump as Jesus, Naruto … and Elvis? The US president’s wildest Truth Social posts of 2026 | Arwa Mahdawi](https://www.theguardian.com/global/commentisfree/2026/dec/21/trump-truth-social-posts-2026)
+Trump posted more than 8,300 times this year, spewing off AI slop, threats on other world leaders and nonstop rampages “Truth Social is the most powerful and popular social media platform in the world [ sic ] because it…
+<sub>Dec 21, 6:00 AM</sub>
 
 ## Al Jazeera
-### [Rohingya ‘held for ransom’ on uninhabited Thai island](https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss)
-Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.
-<sub>Dec 20, 10:03 AM</sub>
+### [Will Benjamin Netanyahu be able to make a comeback?](https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss)
+Israel’s former prime minister calls on supporters to demonstrate.
+<sub>Dec 21, 1:41 PM</sub>
 
 ## Ars Technica
-### [What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.](https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/)
-Average global surface air temperature for an entire month was more than 2° Celsius.
-<sub>Dec 20, 7:05 AM</sub>
+### [Private companies will land astronauts on the Moon. But who's calling the shots?](https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/)
+Agency chief highlights the need for NASA to maintain "command and control" of lunar operations.
+<sub>Dec 21, 2:11 PM</sub>
 
 ## WIRED Backchannel
 ### [‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s](https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/)
@@ -41,36 +41,36 @@ The actor caught backlash for her recent ads with the telehealth company after p
 <sub>Dec 15, 11:42 AM</sub>
 
 ## WIRED Science
-### [The US Has a Poop Problem, and Congress Just Made It Worse](https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/)
-BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.
-<sub>Dec 20, 6:30 AM</sub>
+### [What’s the Winter Solstice? Celebrations, Science, Livestream](https://www.wired.com/story/winter-solstice/)
+Here’s what happens on the longest night of the year—in the solar system and across different cultures here on Earth.
+<sub>Dec 21, 6:30 AM</sub>
 
 ## WIRED Business
-### [Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case](https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/)
-The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets
-<sub>Dec 18, 6:41 PM</sub>
+### [2026 Was the Year of ‘Too Big to Fire’](https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/)
+It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.
+<sub>Dec 21, 6:00 AM</sub>
 
 ## The New Yorker
-### [Can World Leaders Get a Grip on A.I.?](https://www.newyorker.com/magazine/2026/12/28/can-world-leaders-get-a-grip-on-ai)
-During much of the year, there have been calls for some sort of global guidelines on A.I. And all the people who might impose such rules were at the G-20 in Miami.
-<sub>Dec 20, 6:00 AM</sub>
+### [How The Onion Took Over Infowars](https://www.newyorker.com/magazine/2026/12/28/area-man-buys-paper)
+Ben Collins, a journalist who once covered online disinformation, now leads both a spoof newspaper and a mock conspiracy-theory hub.
+<sub>Dec 21, 6:00 AM</sub>
 
 ## New York Mag The Cut
-### [Get a Sneak Peak at Your Winter With These Horoscopes](http://www.thecut.com/article/winter-solstice-horoscopes-2026-full-moon-capricorn.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-The Winter Solstice and the start of Capricorn Season and the final full moon of 2026 are making for some totally unexpected vibes.
-<sub>Dec 20, 9:00 AM</sub>
+### [Your Holiday Air Travel May Include Rihanna](http://www.thecut.com/article/your-holiday-air-travel-may-include-rihanna.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+She was in high spirits during a commercial flight to Stockton, California, this weekend.
+<sub>Dec 21, 11:30 AM</sub>
 
 ## New York Mag Curbed
-### [Ayat is Fighting to Stay at Its East Village Location](http://www.curbed.com/article/ayat-suing-east-village-landlord.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-The Palestinian restaurant chain says its landlord is asking for double the rent to put up some tables and chairs.
-<sub>Dec 18, 2:05 PM</sub>
+### [A Two-Bedroom Duplex on Columbus Avenue With an Emerald Bathroom for $895,000](http://www.curbed.com/article/nyc-apartments-under-a-million-upper-west-side-tudor-city-spuyten-duyvil.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+And a grand one-bedroom in an Emery Roth overlooking the Hudson.
+<sub>Dec 21, 7:00 AM</sub>
 
 ## Fox59
-### [Robbery investigation leads to fatal police shooting in Monroe County](https://fox59.com/news/indiana-state-police-investigating-police-shooting-in-ellettsville/)
-MONROE COUNTY, Ind. — The Indiana State Police are investigating a police shooting in an Ellettsville laundromat on Saturday morning that left one male dead. According to ISP, the Monroe County Sheriff's Office was calle…
-<sub>Dec 19, 10:17 AM</sub>
+### [Richard Allen's conviction being overturned 'is not a declaration of innocence,' victim's family says](https://fox59.com/news/indycrime/richard-allens-conviction-being-overturned-is-not-a-declaration-of-innocence-victims-family-says/)
+DELPHI, Ind. — The family of Libby German spoke out on Monday, saying that the Indiana Court of Appeals' decision to overturn Richard Allen's conviction in the Delphi murders case is not "a declaration of innocence." "It…
+<sub>Dec 21, 10:50 AM</sub>
 
 ## Mirror Indy
-### [Colts to shift training camp south of Eagle Creek Park](https://mirrorindy.org/indianapolis-colts-practice-field-eagle-creek-geisse-soccer-comp/)
-Some neighbors worry as Indy Parks gives up land for a new Colts practice field. The post Colts to shift training camp south of Eagle Creek Park appeared first on Mirror Indy .
-<sub>Dec 18, 2:07 PM</sub>
+### [Think Indy isn’t hip enough? ‘Literally go somewhere else and come back.’](https://mirrorindy.org/indianapolis-public-art-rokh-design-studio-danicia-monet-malone/)
+Danicia Monét Malone talks about the city’s ‘gifts and gaps’ — and how public art makes us better neighbors. The post Think Indy isn’t hip enough? ‘Literally go somewhere else and come back.’ appeared first on Mirror Ind…
+<sub>Dec 21, 6:00 AM</sub>
