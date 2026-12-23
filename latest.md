@@ -1,39 +1,39 @@
 # The Daily Digest
 
-_Tuesday, December 22, 2026 — generated 12:35 PM EST_
+_Wednesday, December 23, 2026 — generated 12:16 PM EST_
 
 ## NYT
-### [U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan](https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html)
-Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.
-<sub>Dec 22, 10:54 AM</sub>
+### [The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred](https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html)
+One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet…
+<sub>Dec 23, 11:24 AM</sub>
 
 ## NPR
-### [OpenAI agents wrote poetry and organized a 'wedding'](https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding)
-Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their "daughter" and made a video game about their "wedding."
-<sub>Dec 22, 11:12 AM</sub>
+### [Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II](https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation)
+Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.
+<sub>Dec 23, 10:15 AM</sub>
 
 ## WaPo Politics
 _Couldn't load this source: Remote end closed connection without response_
 
 ## BBC News
-### [Sixth man jailed for sexual abuse of Joanne Young](https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss)
-Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.
-<sub>Dec 22, 9:15 AM</sub>
+### [Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches](https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss)
+Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
+<sub>Dec 23, 8:37 AM</sub>
 
 ## The Guardian
-### [Fans weigh new Harry Potter series against JK Rowling’s politics: ‘I don’t feel guilty’](https://www.theguardian.com/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans)
-The author’s campaigning on trans issues has disillusioned some Harry Potter devotees, but will a new HBO Max series reel them back in? For Ashika Davechand, 40, founder of a corporate advisory firm, the hardest part of…
-<sub>Dec 22, 7:00 AM</sub>
+### [Clint Eastwood – a monumental figure in movie-making](https://www.theguardian.com/film/2026/dec/22/clint-eastwood-a-monumental-figure-in-movie-making)
+Steely performances in the ‘Dollars’ and Dirty Harry movies made a star of Clint Eastwood. His accomplishments as an actor, director and producer over his eight-decade career cultivated a legendary status ‘The poncho. Th…
+<sub>Dec 22, 9:20 PM</sub>
 
 ## Al Jazeera
-### [Israeli attacks kill five Palestinians across Gaza](https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss)
-Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.
-<sub>Dec 22, 12:15 PM</sub>
+### [People in Lebanon adapt to protests and road closures](https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss)
+People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.
+<sub>Dec 23, 11:38 AM</sub>
 
 ## Ars Technica
-### [Congress just made it a lot harder for Trump to keep his trade truce with China](https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/)
-Congress calls it the “strongest package of export controls of all time.” China calls it "coercion."
-<sub>Dec 22, 12:20 PM</sub>
+### [US AI regulations, from principles to (a lack of) actions](https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/)
+Dr. Alondra Nelson talks about how the US might handle AI regulation.
+<sub>Dec 23, 11:01 AM</sub>
 
 ## WIRED Backchannel
 ### [‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s](https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/)
@@ -41,14 +41,14 @@ The actor caught backlash for her recent ads with the telehealth company after p
 <sub>Dec 15, 11:42 AM</sub>
 
 ## WIRED Science
-### [What’s the Winter Solstice? Celebrations, Science, Livestream](https://www.wired.com/story/winter-solstice/)
-Here’s what happens on the longest night of the year—in the solar system and across different cultures here on Earth.
-<sub>Dec 21, 6:30 AM</sub>
+### [Stratospheric Airships Might Finally Be Ready for Prime Time](https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/)
+A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.
+<sub>Dec 23, 6:45 AM</sub>
 
 ## WIRED Business
-### [Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire](https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/)
-Intel’s top executive, Lip-Bu Tan, has started a new venture capital firm with his son. “It’s kind of my hobby,” Tan tells WIRED.
-<sub>Dec 22, 12:27 PM</sub>
+### [A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point](https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/)
+The conversation around artificial intelligence and higher education shouldn’t just be about cheating.
+<sub>Dec 23, 5:30 AM</sub>
 
 ## The New Yorker
 ### [The Long Wait of Russia’s Exiled Opposition](https://www.newyorker.com/news/the-lede/the-long-wait-of-russias-exiled-opposition)
@@ -56,21 +56,21 @@ Locked out of the government and cast across the globe, the political forces tha
 <sub>Dec 22, 6:00 AM</sub>
 
 ## New York Mag The Cut
-### [Britney Spears Wants Us to ‘Leave Justin Alone’](http://www.thecut.com/article/britney-spears-wants-us-to-leave-justin-timberlake-alone.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-After Justin Timberlake said that Spears had “weaponized” her abortion against him in her memoir, the singer is sticking up for her ex-boyfriend.
-<sub>Dec 22, 10:04 AM</sub>
+### [Where Jennifer Fisher Gets the Perfect White T-Shirt](http://www.thecut.com/article/where-jennifer-fisher-gets-the-perfect-white-t-shirt.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+The jewelry designer shares her signature scent and her bracelet stack.
+<sub>Dec 23, 7:00 AM</sub>
 
 ## New York Mag Curbed
-### [Building Collapses Are Rare — But Not Rare Enough](http://www.curbed.com/article/prevent-next-building-collapse-dob-corruption-enforcement.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-To prevent more catastrophes, the city will have to shore up enforcement.
-<sub>Dec 22, 7:00 AM</sub>
+### [The Look Book Goes to Marina Abramovic’s 80th-Birthday Party](http://www.curbed.com/article/marina-abramovic-80th-birthday-photos.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+The dress code was “Balkan chic with a personal touch” as dinner guests toasted the artist’s eight decades at the Park Avenue Armory.
+<sub>Dec 23, 10:01 AM</sub>
 
 ## Fox59
-### [Man charged for brake checking school bus, causing interstate crash that injured several children](https://fox59.com/indiana-news/man-charged-for-brake-checking-school-bus-causing-interstate-crash-that-injured-several-children/)
-INDIANAPOLIS — A man has been charged with 11 felonies after police said he unnecessarily slammed on his brakes in front of a school bus full of children and caused a multi-vehicle crash that left the bus lying on its si…
-<sub>Dec 22, 11:13 AM</sub>
+### [Severe threat then winter blast inbound](https://fox59.com/weather/severe-threat-this-evening-winter-blast-inbound/)
+A wild 24-hour weather stretch is ahead...let us ease you into it! First off, this morning brings a return to rainfall, as mild temperatures hold across the state! Grab that umbrella, if heading out, as shower chances wi…
+<sub>Dec 23, 5:15 AM</sub>
 
 ## Mirror Indy
-### [Wheeler Mission tries making Christmas special at men’s shelter](https://mirrorindy.org/indianapolis-homeless-shelter-makes-christmas-special-wheeler-mission/)
-Phil Thompson knows what it’s like to spend Christmas at a homeless shelter. The post Wheeler Mission tries making Christmas special at men’s shelter appeared first on Mirror Indy .
-<sub>Dec 22, 5:50 AM</sub>
+### [A look back at 85 years of Edna Martin Christian Center](https://mirrorindy.org/edna-martin-christian-center-85-years-martindale-brightwood-east-side-indianapolis-community-support-services/)
+Leaders say the center has created a sense of stability in Martindale-Brightwood. The post A look back at 85 years of Edna Martin Christian Center appeared first on Mirror Indy .
+<sub>Dec 23, 5:30 AM</sub>
