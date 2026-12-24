@@ -1,39 +1,39 @@
 # The Daily Digest
 
-_Wednesday, December 23, 2026 — generated 12:16 PM EST_
+_Thursday, December 24, 2026 — generated 12:08 PM EST_
 
 ## NYT
-### [The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred](https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html)
-One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet…
-<sub>Dec 23, 11:24 AM</sub>
+### [Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story](https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html)
+The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.
+<sub>Dec 24, 11:07 AM</sub>
 
 ## NPR
-### [Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II](https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation)
-Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.
-<sub>Dec 23, 10:15 AM</sub>
+### [Russia and Ukraine accuse each other of violating Christmas ceasefire](https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire)
+Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.
+<sub>Dec 24, 9:40 AM</sub>
 
 ## WaPo Politics
 _Couldn't load this source: Remote end closed connection without response_
 
 ## BBC News
-### [Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches](https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss)
-Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
-<sub>Dec 23, 8:37 AM</sub>
+### [Ukraine and European allies call for 48-hour truce to extend into January](https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss)
+Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.
+<sub>Dec 24, 8:27 AM</sub>
 
 ## The Guardian
-### [Clint Eastwood – a monumental figure in movie-making](https://www.theguardian.com/film/2026/dec/22/clint-eastwood-a-monumental-figure-in-movie-making)
-Steely performances in the ‘Dollars’ and Dirty Harry movies made a star of Clint Eastwood. His accomplishments as an actor, director and producer over his eight-decade career cultivated a legendary status ‘The poncho. Th…
-<sub>Dec 22, 9:20 PM</sub>
+### [Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?](https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building)
+Democrats have vowed to investigate the sale of the American Red Cross building to the president’s library foundation, which already faces legal challenge Donald Trump’s plan to buy the historic headquarters of the Ameri…
+<sub>Dec 24, 11:49 AM</sub>
 
 ## Al Jazeera
-### [People in Lebanon adapt to protests and road closures](https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss)
-People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.
-<sub>Dec 23, 11:38 AM</sub>
+### [26 miners rescued from flooded gold mine in northern Bolivia](https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss)
+26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.
+<sub>Dec 24, 11:36 AM</sub>
 
 ## Ars Technica
-### [US AI regulations, from principles to (a lack of) actions](https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/)
-Dr. Alondra Nelson talks about how the US might handle AI regulation.
-<sub>Dec 23, 11:01 AM</sub>
+### [A spacecraft looked back at Earth to see how to spot oceans on exoplanets](https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/)
+Watching Earth from spacecraft to understand what living planets look like.
+<sub>Dec 24, 10:00 AM</sub>
 
 ## WIRED Backchannel
 ### [‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s](https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/)
@@ -41,36 +41,36 @@ The actor caught backlash for her recent ads with the telehealth company after p
 <sub>Dec 15, 11:42 AM</sub>
 
 ## WIRED Science
-### [Stratospheric Airships Might Finally Be Ready for Prime Time](https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/)
-A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.
-<sub>Dec 23, 6:45 AM</sub>
+### [A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth](https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/)
+Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.
+<sub>Dec 24, 5:00 AM</sub>
 
 ## WIRED Business
-### [A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point](https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/)
-The conversation around artificial intelligence and higher education shouldn’t just be about cheating.
-<sub>Dec 23, 5:30 AM</sub>
+### [Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope](https://www.wired.com/story/expired-tired-wired-ai-religion/)
+This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.
+<sub>Dec 24, 6:00 AM</sub>
 
 ## The New Yorker
-### [The Long Wait of Russia’s Exiled Opposition](https://www.newyorker.com/news/the-lede/the-long-wait-of-russias-exiled-opposition)
-Locked out of the government and cast across the globe, the political forces that oppose Putin are largely left waiting for whatever comes next.
-<sub>Dec 22, 6:00 AM</sub>
+### [For Christmas, Pope Leo Wants to Show Families a Bit of Kindness](https://www.newyorker.com/news/the-lede/for-christmas-pope-leo-wants-to-show-families-a-bit-of-kindness)
+’Tis the season for such recommendations, because they resonate with the “difficult situation” faced by the first family of Christianity.
+<sub>Dec 24, 6:00 AM</sub>
 
 ## New York Mag The Cut
-### [Where Jennifer Fisher Gets the Perfect White T-Shirt](http://www.thecut.com/article/where-jennifer-fisher-gets-the-perfect-white-t-shirt.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-The jewelry designer shares her signature scent and her bracelet stack.
-<sub>Dec 23, 7:00 AM</sub>
+### [Poison for Christmas](http://www.thecut.com/article/squishy-toys-safety-risks-and-recalls.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+Squishy toys keep sending kids to the hospital.
+<sub>Dec 24, 9:00 AM</sub>
 
 ## New York Mag Curbed
-### [The Look Book Goes to Marina Abramovic’s 80th-Birthday Party](http://www.curbed.com/article/marina-abramovic-80th-birthday-photos.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
-The dress code was “Balkan chic with a personal touch” as dinner guests toasted the artist’s eight decades at the Park Avenue Armory.
-<sub>Dec 23, 10:01 AM</sub>
+### [It Was a Good Year for Tenants](http://www.curbed.com/article/tenant-mamdani-2026-rent-freeze-ripoff-heat-buyback.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part)
+And it wasn’t just the rent freeze.
+<sub>Dec 24, 7:05 AM</sub>
 
 ## Fox59
-### [Severe threat then winter blast inbound](https://fox59.com/weather/severe-threat-this-evening-winter-blast-inbound/)
-A wild 24-hour weather stretch is ahead...let us ease you into it! First off, this morning brings a return to rainfall, as mild temperatures hold across the state! Grab that umbrella, if heading out, as shower chances wi…
-<sub>Dec 23, 5:15 AM</sub>
+### [Storm threats this evening, colder with flurries on Christmas Eve](https://fox59.com/news/storm-threat-his-evening-colder-with-flurries-on-christmas-eve/)
+An approaching cold front brought gusty winds and a half-inch to an inch rain on Wednesday and the heavy rains have reduced our evening severe weather threat across most of the state. This powerful storm system will move…
+<sub>Dec 23, 4:11 PM</sub>
 
 ## Mirror Indy
-### [A look back at 85 years of Edna Martin Christian Center](https://mirrorindy.org/edna-martin-christian-center-85-years-martindale-brightwood-east-side-indianapolis-community-support-services/)
-Leaders say the center has created a sense of stability in Martindale-Brightwood. The post A look back at 85 years of Edna Martin Christian Center appeared first on Mirror Indy .
-<sub>Dec 23, 5:30 AM</sub>
+### [Mold new friendships at Beech Grove Clay Works](https://mirrorindy.org/beech-grove-clay-works-pottery-studio-ceramic-art-southside-marion-county/)
+The southside city’s only pottery studio is a place for creativity, support and friendship. The post Mold new friendships at Beech Grove Clay Works appeared first on Mirror Indy .
+<sub>Dec 24, 6:00 AM</sub>

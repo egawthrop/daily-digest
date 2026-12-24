@@ -6,56 +6,56 @@
     <atom:link href="https://egawthrop.github.io/daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>One top story from each of my chosen publications, updated daily.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:16:17 +0000</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 17:16:17 +0000</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:08:51 +0000</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 17:08:51 +0000</pubDate>
     <ttl>720</ttl>
     <item>
-      <title>NYT: The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred</title>
-      <link>https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html</guid>
-      <pubDate>Wed, 23 Dec 2026 16:24:24 +0000</pubDate>
+      <title>NYT: Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story</title>
+      <link>https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html</guid>
+      <pubDate>Thu, 24 Dec 2026 16:07:20 +0000</pubDate>
       <source>NYT</source>
-      <description>One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet…</description>
+      <description>The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.</description>
     </item>
     <item>
-      <title>NPR: Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II</title>
-      <link>https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation</link>
-      <guid isPermaLink="true">https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation</guid>
-      <pubDate>Wed, 23 Dec 2026 15:15:40 +0000</pubDate>
+      <title>NPR: Russia and Ukraine accuse each other of violating Christmas ceasefire</title>
+      <link>https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire</link>
+      <guid isPermaLink="true">https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire</guid>
+      <pubDate>Thu, 24 Dec 2026 14:40:34 +0000</pubDate>
       <source>NPR</source>
-      <description>Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.</description>
+      <description>Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.</description>
     </item>
     <item>
-      <title>BBC News: Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches</title>
-      <link>https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Wed, 23 Dec 2026 13:37:26 +0000</pubDate>
+      <title>BBC News: Ukraine and European allies call for 48-hour truce to extend into January</title>
+      <link>https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss</guid>
+      <pubDate>Thu, 24 Dec 2026 13:27:00 +0000</pubDate>
       <source>BBC News</source>
-      <description>Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.</description>
+      <description>Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.</description>
     </item>
     <item>
-      <title>The Guardian: Clint Eastwood – a monumental figure in movie-making</title>
-      <link>https://www.theguardian.com/film/2026/dec/22/clint-eastwood-a-monumental-figure-in-movie-making</link>
-      <guid isPermaLink="true">https://www.theguardian.com/film/2026/dec/22/clint-eastwood-a-monumental-figure-in-movie-making</guid>
-      <pubDate>Wed, 23 Dec 2026 02:20:57 +0000</pubDate>
+      <title>The Guardian: Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?</title>
+      <link>https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building</link>
+      <guid isPermaLink="true">https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building</guid>
+      <pubDate>Thu, 24 Dec 2026 16:49:27 +0000</pubDate>
       <source>The Guardian</source>
-      <description>Steely performances in the ‘Dollars’ and Dirty Harry movies made a star of Clint Eastwood. His accomplishments as an actor, director and producer over his eight-decade career cultivated a legendary status ‘The poncho. Th…</description>
+      <description>Democrats have vowed to investigate the sale of the American Red Cross building to the president’s library foundation, which already faces legal challenge Donald Trump’s plan to buy the historic headquarters of the Ameri…</description>
     </item>
     <item>
-      <title>Al Jazeera: People in Lebanon adapt to protests and road closures</title>
-      <link>https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss</link>
-      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss</guid>
-      <pubDate>Wed, 23 Dec 2026 16:38:11 +0000</pubDate>
+      <title>Al Jazeera: 26 miners rescued from flooded gold mine in northern Bolivia</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss</link>
+      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss</guid>
+      <pubDate>Thu, 24 Dec 2026 16:36:17 +0000</pubDate>
       <source>Al Jazeera</source>
-      <description>People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.</description>
+      <description>26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.</description>
     </item>
     <item>
-      <title>Ars Technica: US AI regulations, from principles to (a lack of) actions</title>
-      <link>https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/</link>
-      <guid isPermaLink="true">https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/</guid>
-      <pubDate>Wed, 23 Dec 2026 16:01:07 +0000</pubDate>
+      <title>Ars Technica: A spacecraft looked back at Earth to see how to spot oceans on exoplanets</title>
+      <link>https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/</link>
+      <guid isPermaLink="true">https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:23 +0000</pubDate>
       <source>Ars Technica</source>
-      <description>Dr. Alondra Nelson talks about how the US might handle AI regulation.</description>
+      <description>Watching Earth from spacecraft to understand what living planets look like.</description>
     </item>
     <item>
       <title>WIRED Backchannel: ‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s</title>
@@ -66,60 +66,60 @@
       <description>The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.</description>
     </item>
     <item>
-      <title>WIRED Science: Stratospheric Airships Might Finally Be Ready for Prime Time</title>
-      <link>https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/</link>
-      <guid isPermaLink="true">https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/</guid>
-      <pubDate>Wed, 23 Dec 2026 11:45:00 +0000</pubDate>
+      <title>WIRED Science: A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth</title>
+      <link>https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/</link>
+      <guid isPermaLink="true">https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
       <source>WIRED Science</source>
-      <description>A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.</description>
+      <description>Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.</description>
     </item>
     <item>
-      <title>WIRED Business: A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point</title>
-      <link>https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/</link>
-      <guid isPermaLink="true">https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/</guid>
-      <pubDate>Wed, 23 Dec 2026 10:30:00 +0000</pubDate>
+      <title>WIRED Business: Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope</title>
+      <link>https://www.wired.com/story/expired-tired-wired-ai-religion/</link>
+      <guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-religion/</guid>
+      <pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
       <source>WIRED Business</source>
-      <description>The conversation around artificial intelligence and higher education shouldn’t just be about cheating.</description>
+      <description>This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.</description>
     </item>
     <item>
-      <title>The New Yorker: The Long Wait of Russia’s Exiled Opposition</title>
-      <link>https://www.newyorker.com/news/the-lede/the-long-wait-of-russias-exiled-opposition</link>
-      <guid isPermaLink="true">https://www.newyorker.com/news/the-lede/the-long-wait-of-russias-exiled-opposition</guid>
-      <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
+      <title>The New Yorker: For Christmas, Pope Leo Wants to Show Families a Bit of Kindness</title>
+      <link>https://www.newyorker.com/news/the-lede/for-christmas-pope-leo-wants-to-show-families-a-bit-of-kindness</link>
+      <guid isPermaLink="true">https://www.newyorker.com/news/the-lede/for-christmas-pope-leo-wants-to-show-families-a-bit-of-kindness</guid>
+      <pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
       <source>The New Yorker</source>
-      <description>Locked out of the government and cast across the globe, the political forces that oppose Putin are largely left waiting for whatever comes next.</description>
+      <description>’Tis the season for such recommendations, because they resonate with the “difficult situation” faced by the first family of Christianity.</description>
     </item>
     <item>
-      <title>New York Mag The Cut: Where Jennifer Fisher Gets the Perfect White T-Shirt</title>
-      <link>http://www.thecut.com/article/where-jennifer-fisher-gets-the-perfect-white-t-shirt.html?utm_source=rss&amp;utm_medium=social_acct&amp;utm_campaign=feed-part</link>
-      <guid isPermaLink="true">http://www.thecut.com/article/where-jennifer-fisher-gets-the-perfect-white-t-shirt.html?utm_source=rss&amp;utm_medium=social_acct&amp;utm_campaign=feed-part</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      <title>New York Mag The Cut: Poison for Christmas</title>
+      <link>http://www.thecut.com/article/squishy-toys-safety-risks-and-recalls.html?utm_source=rss&amp;utm_medium=social_acct&amp;utm_campaign=feed-part</link>
+      <guid isPermaLink="true">http://www.thecut.com/article/squishy-toys-safety-risks-and-recalls.html?utm_source=rss&amp;utm_medium=social_acct&amp;utm_campaign=feed-part</guid>
+      <pubDate>Thu, 24 Dec 2026 14:00:31 +0000</pubDate>
       <source>New York Mag The Cut</source>
-      <description>The jewelry designer shares her signature scent and her bracelet stack.</description>
+      <description>Squishy toys keep sending kids to the hospital.</description>
     </item>
     <item>
-      <title>New York Mag Curbed: The Look Book Goes to Marina Abramovic’s 80th-Birthday Party</title>
-      <link>http://www.curbed.com/article/marina-abramovic-80th-birthday-photos.html?utm_source=rss&amp;utm_medium=social_acct&amp;utm_campaign=feed-part</link>
-      <guid isPermaLink="true">http://www.curbed.com/article/marina-abramovic-80th-birthday-photos.html?utm_source=rss&amp;utm_medium=social_acct&amp;utm_campaign=feed-part</guid>
-      <pubDate>Wed, 23 Dec 2026 15:01:00 +0000</pubDate>
+      <title>New York Mag Curbed: It Was a Good Year for Tenants</title>
+      <link>http://www.curbed.com/article/tenant-mamdani-2026-rent-freeze-ripoff-heat-buyback.html?utm_source=rss&amp;utm_medium=social_acct&amp;utm_campaign=feed-part</link>
+      <guid isPermaLink="true">http://www.curbed.com/article/tenant-mamdani-2026-rent-freeze-ripoff-heat-buyback.html?utm_source=rss&amp;utm_medium=social_acct&amp;utm_campaign=feed-part</guid>
+      <pubDate>Thu, 24 Dec 2026 12:05:32 +0000</pubDate>
       <source>New York Mag Curbed</source>
-      <description>The dress code was “Balkan chic with a personal touch” as dinner guests toasted the artist’s eight decades at the Park Avenue Armory.</description>
+      <description>And it wasn’t just the rent freeze.</description>
     </item>
     <item>
-      <title>Fox59: Severe threat then winter blast inbound</title>
-      <link>https://fox59.com/weather/severe-threat-this-evening-winter-blast-inbound/</link>
-      <guid isPermaLink="true">https://fox59.com/weather/severe-threat-this-evening-winter-blast-inbound/</guid>
-      <pubDate>Wed, 23 Dec 2026 10:15:34 +0000</pubDate>
+      <title>Fox59: Storm threats this evening, colder with flurries on Christmas Eve</title>
+      <link>https://fox59.com/news/storm-threat-his-evening-colder-with-flurries-on-christmas-eve/</link>
+      <guid isPermaLink="true">https://fox59.com/news/storm-threat-his-evening-colder-with-flurries-on-christmas-eve/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:11:35 +0000</pubDate>
       <source>Fox59</source>
-      <description>A wild 24-hour weather stretch is ahead...let us ease you into it! First off, this morning brings a return to rainfall, as mild temperatures hold across the state! Grab that umbrella, if heading out, as shower chances wi…</description>
+      <description>An approaching cold front brought gusty winds and a half-inch to an inch rain on Wednesday and the heavy rains have reduced our evening severe weather threat across most of the state. This powerful storm system will move…</description>
     </item>
     <item>
-      <title>Mirror Indy: A look back at 85 years of Edna Martin Christian Center</title>
-      <link>https://mirrorindy.org/edna-martin-christian-center-85-years-martindale-brightwood-east-side-indianapolis-community-support-services/</link>
-      <guid isPermaLink="true">https://mirrorindy.org/edna-martin-christian-center-85-years-martindale-brightwood-east-side-indianapolis-community-support-services/</guid>
-      <pubDate>Wed, 23 Dec 2026 10:30:00 +0000</pubDate>
+      <title>Mirror Indy: Mold new friendships at Beech Grove Clay Works</title>
+      <link>https://mirrorindy.org/beech-grove-clay-works-pottery-studio-ceramic-art-southside-marion-county/</link>
+      <guid isPermaLink="true">https://mirrorindy.org/beech-grove-clay-works-pottery-studio-ceramic-art-southside-marion-county/</guid>
+      <pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
       <source>Mirror Indy</source>
-      <description>Leaders say the center has created a sense of stability in Martindale-Brightwood. The post A look back at 85 years of Edna Martin Christian Center appeared first on Mirror Indy .</description>
+      <description>The southside city’s only pottery studio is a place for creativity, support and friendship. The post Mold new friendships at Beech Grove Clay Works appeared first on Mirror Indy .</description>
     </item>
   </channel>
 </rss>
